@@ -33,13 +33,28 @@ const ChatWidget = () => {
 
   const hasUserMessages = messages.some((m) => m.role === "user");
   const lastMessageRef = useRef<HTMLDivElement>(null);
+  const lastUserMessageRef = useRef<HTMLDivElement>(null);
+  const scrollContainerRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     if (language && messages.length === 0) {
       setMessages([WELCOME_MESSAGES[language]]);
+      // Ensure the welcome message is visible from the top
+      requestAnimationFrame(() => {
+        scrollContainerRef.current?.scrollTo({ top: 0 });
+      });
     }
   }, [language, messages.length]);
 
+  // When the user sends a message, scroll so their message is visible at the top
+  useEffect(() => {
+    const last = messages[messages.length - 1];
+    if (last?.role === "user") {
+      lastUserMessageRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  }, [messages]);
+
+  // When the assistant replies, scroll to the top of that reply
   useEffect(() => {
     if (hasUserMessages && !isLoading && messages.length > 0 && messages[messages.length - 1].role === "assistant") {
       lastMessageRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -135,7 +150,7 @@ const ChatWidget = () => {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 20, scale: 0.95 }}
             transition={{ duration: 0.25 }}
-            className="fixed overflow-hidden flex flex-col bg-bg-dark/95 backdrop-blur-xl border border-white/10 shadow-2xl md:z-50 md:bottom-[7rem] md:right-6 md:w-[380px] md:h-[70vh] md:max-h-[600px] md:rounded-2xl max-md:top-0 max-md:left-0 max-md:right-0 max-md:bottom-0 max-md:z-[70] max-md:rounded-none"
+            className="fixed overflow-hidden flex flex-col bg-bg-dark/95 backdrop-blur-xl border border-white/10 shadow-2xl md:z-50 md:bottom-[7rem] md:right-6 md:w-[380px] md:h-[80vh] md:max-h-[680px] md:rounded-2xl max-md:top-0 max-md:left-0 max-md:right-0 max-md:bottom-0 max-md:z-[70] max-md:rounded-none"
             style={{ maxWidth: '100vw', WebkitOverflowScrolling: 'touch' }}
           >
             {/* Header */}
@@ -219,9 +234,18 @@ const ChatWidget = () => {
             ) : (
               <>
                 {/* Messages */}
-                <div className="flex-1 overflow-y-auto p-4 space-y-3 scrollbar-hide">
+                <div ref={scrollContainerRef} className="flex-1 overflow-y-auto p-4 space-y-3 scrollbar-hide">
                   {messages.map((m, i) => (
-                    <div key={i} ref={i === messages.length - 1 && m.role === "assistant" ? lastMessageRef : undefined}>
+                    <div
+                      key={i}
+                      ref={
+                        i === messages.length - 1 && m.role === "assistant"
+                          ? lastMessageRef
+                          : i === messages.length - 1 && m.role === "user"
+                            ? lastUserMessageRef
+                            : undefined
+                      }
+                    >
                       <ChatMessage role={m.role} content={m.content} />
                     </div>
                   ))}
