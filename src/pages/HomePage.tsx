@@ -46,8 +46,8 @@ const HomePage = () => {
       {/* Hero */}
       <section className="relative bg-forest-dark overflow-hidden">
         <div className="absolute inset-0">
-          <img src={heroImage} alt="Healthcare consultation at Lynda Michelle Medical Centre" className="w-full h-full object-cover opacity-30" />
-          <div className="absolute inset-0 bg-gradient-to-r from-forest-dark via-forest-dark/95 to-forest-dark/60" />
+          <img src={heroImage} alt="Healthcare consultation at Lynda Michelle Medical Centre" className="w-full h-full object-cover opacity-70" />
+          <div className="absolute inset-0 bg-gradient-to-r from-forest-dark via-forest-dark/85 to-forest-dark/35" />
         </div>
         <div className="relative container mx-auto px-6 py-24 md:py-32 lg:py-40">
           <motion.div initial="hidden" animate="visible" variants={fadeUp} transition={{ duration: 0.7 }} className="max-w-2xl">

@@ -40,8 +40,8 @@ const FutureHospitalPage = () => {
     <>
       <section className="relative bg-forest-dark overflow-hidden py-16 lg:py-24">
         <div className="absolute inset-0">
-          <img src={futureImage} alt="Planned hospital expansion for Lynda Michelle Medical Centre" className="w-full h-full object-cover opacity-20" />
-          <div className="absolute inset-0 bg-gradient-to-t from-forest-dark via-forest-dark/90 to-forest-dark/70" />
+          <img src={futureImage} alt="Planned hospital expansion for Lynda Michelle Medical Centre" className="w-full h-full object-cover opacity-70" />
+          <div className="absolute inset-0 bg-gradient-to-t from-forest-dark via-forest-dark/70 to-forest-dark/35" />
         </div>
         <div className="relative container mx-auto px-6">
           <motion.div initial="hidden" animate="visible" variants={fadeUp} className="max-w-2xl">
