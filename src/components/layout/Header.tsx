@@ -129,13 +129,14 @@ const Header = () => {
           </nav>
 
           <div className="flex items-center gap-3 shrink-0">
-            <a
-              href="tel:+256741008049"
-              className="hidden md:flex items-center gap-1.5 text-sm text-muted-foreground hover:text-primary transition-colors"
-            >
-              <Phone className="w-3.5 h-3.5" />
-              <span>+256 741 008 049</span>
-            </a>
+            <details className="hidden md:block relative text-sm">
+              <summary className="cursor-pointer flex items-center gap-1.5 text-muted-foreground hover:text-primary"><Phone className="w-3.5 h-3.5" /> Contact <ChevronDown className="w-3.5 h-3.5" /></summary>
+              <div className="absolute right-0 top-full mt-3 w-72 bg-popover text-popover-foreground border border-border rounded-lg shadow-lg p-4 space-y-3">
+                <a href="https://wa.me/256704179650" target="_blank" rel="noopener noreferrer" className="block">WhatsApp assistant (24 hours): +256 704 179 650</a>
+                <a href="tel:+256741008049" className="block">Front desk (call or WhatsApp): +256 741 008 049</a>
+                <a href="tel:+256772590967" className="block">Emergencies: +256 772 590 967</a>
+              </div>
+            </details>
             <Link
               to="/contact"
               className="hidden lg:inline-flex bg-primary text-primary-foreground px-5 py-2.5 rounded-lg text-sm font-semibold hover:bg-forest-light transition-colors"
@@ -232,8 +233,10 @@ const Header = () => {
                   href="tel:+256741008049"
                   className="block w-full text-center border border-border px-6 py-3 rounded-lg text-base font-medium text-foreground hover:bg-muted transition-colors"
                 >
-                  📞 +256 741 008 049
+                  Front desk (call or WhatsApp): +256 741 008 049
                 </a>
+                <a href="https://wa.me/256704179650" target="_blank" rel="noopener noreferrer" className="block px-6 py-3 text-center text-sm text-foreground">WhatsApp assistant (24 hours): +256 704 179 650</a>
+                <a href="tel:+256772590967" className="block px-6 py-3 text-center text-sm text-foreground">Emergencies: +256 772 590 967</a>
               </div>
             </div>
           </motion.div>

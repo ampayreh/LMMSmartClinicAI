@@ -37,7 +37,7 @@ const FounderStoryPage = () => {
             <p className="text-muted-foreground leading-relaxed">Lynda Michelle Medical Centre is named in memory of Lynda Michelle Muhumuza. This memorial origin anchors the institution in a deeply personal mission: ensuring that families in Budo-Kimbejja and Nsangi have access to dignified, professional, and compassionate healthcare.</p>
 
             <h2 className="text-2xl font-heading font-bold text-foreground mt-10">From Clinic to Institution</h2>
-            <p className="text-muted-foreground leading-relaxed">Established in 2012 at Plot 1246, Budo-Kimbejja, the centre has grown from a small community clinic into a trusted healthcare institution offering 8 core services, partnering with Marie Stopes Uganda for reproductive health, and collaborating with the Ministry of Health and Joint Medical Stores.</p>
+            <p className="text-muted-foreground leading-relaxed">Established in 2012 at Plot 1246, Budo-Kimbejja, the centre has grown from a small community clinic into a trusted healthcare institution offering 8 core services, collaborating with the Ministry of Health and Joint Medical Stores.</p>
             <p className="text-muted-foreground leading-relaxed">Today, Lynda Michelle Medical Centre is a founder-led, woman-led, family-owned healthcare enterprise: operationally serious, community-rooted, and planning for growth.</p>
           </motion.div>
 

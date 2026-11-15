@@ -6,11 +6,9 @@ import { useSEO } from "@/hooks/useSEO";
 const fadeUp = { hidden: { opacity: 0, y: 30 }, visible: { opacity: 1, y: 0 } };
 
 const PARTNERS = [
-  { name: "Marie Stopes Uganda", desc: "Partnership for family planning and reproductive health services.", status: "Active" },
   { name: "Ministry of Health, Uganda", desc: "Training collaboration and health system alignment.", status: "Active" },
   { name: "Joint Medical Stores (JMS)", desc: "Essential medicine and supply chain partner.", status: "Active" },
   { name: "Wakiso District Health", desc: "District-level outreach and health coordination.", status: "Active" },
-  { name: "PEPFAR / USAID", desc: "HIV testing, prevention, and treatment support programmes.", status: "[VERIFY CURRENT RELATIONSHIP]" },
 ];
 
 const ImpactPage = () => {
@@ -54,7 +52,7 @@ const ImpactPage = () => {
             {[
               { icon: Users, value: "9,700+", label: "People served over 3 years" },
               { icon: Target, value: "8", label: "Core healthcare services" },
-              { icon: Handshake, value: "4+", label: "Active partnerships" },
+              { icon: Handshake, value: "3", label: "Active partnerships" },
             ].map((s) => (
               <motion.div key={s.label} initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp}>
                 <s.icon className="w-8 h-8 mx-auto mb-3 text-white/80" />

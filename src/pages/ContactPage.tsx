@@ -1,3 +1,4 @@
+import { OPENING_HOURS, PAYMENT_METHODS, CLINIC_CONTACTS } from "@/lib/clinicInfo";
 import { useState } from "react";
 import { motion } from "framer-motion";
 import { MapPin, Phone, Mail, Clock, MessageCircle } from "lucide-react";
@@ -8,9 +9,12 @@ const fadeUp = { hidden: { opacity: 0, y: 30 }, visible: { opacity: 1, y: 0 } };
 
 const CONTACT_INFO = [
   { icon: MapPin, label: "Location", value: "Plot 1246, Budo-Kimbejja, Nsangi Sub-County, Wakiso District, Uganda", extra: "P.O. Box 148398, Kampala GPO" },
-  { icon: Phone, label: "Phone", value: "+256 741 008 049 (WhatsApp)", extra: "+256 772 590 967" },
+  { icon: MessageCircle, label: CLINIC_CONTACTS.assistant.label, value: CLINIC_CONTACTS.assistant.number, href: CLINIC_CONTACTS.assistant.href },
+  { icon: Phone, label: CLINIC_CONTACTS.frontDesk.label, value: CLINIC_CONTACTS.frontDesk.number, href: CLINIC_CONTACTS.frontDesk.href },
+  { icon: Phone, label: CLINIC_CONTACTS.emergencies.label, value: CLINIC_CONTACTS.emergencies.number, href: CLINIC_CONTACTS.emergencies.href },
+  { icon: Clock, label: "Payment methods", value: `${PAYMENT_METHODS[0]}, ${PAYMENT_METHODS[1]} and ${PAYMENT_METHODS[2]}` },
   { icon: Mail, label: "Email", value: "admin@lyndamichellemed.com" },
-  { icon: Clock, label: "Hours", value: "Monday – Saturday: 8:00 AM – 6:00 PM", extra: "Sunday: Emergency Services Only" },
+  { icon: Clock, label: "Hours", value: OPENING_HOURS },
 ];
 
 const ContactPage = () => {
@@ -55,14 +59,14 @@ const ContactPage = () => {
                   </div>
                   <div>
                     <p className="text-sm font-semibold text-foreground">{c.label}</p>
-                    <p className="text-sm text-muted-foreground">{c.value}</p>
+                    {c.href ? <a href={c.href} className="text-sm text-muted-foreground hover:text-primary">{c.value}</a> : <p className="text-sm text-muted-foreground">{c.value}</p>}
                     {c.extra && <p className="text-sm text-muted-foreground">{c.extra}</p>}
                   </div>
                 </motion.div>
               ))}
 
-              <a href="https://wa.me/256741008049" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-green-600 text-white px-5 py-2.5 rounded-lg text-sm font-semibold hover:bg-green-700 transition-colors">
-                <MessageCircle className="w-4 h-4" /> WhatsApp Us
+              <a href="https://wa.me/256704179650" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-green-600 text-white px-5 py-2.5 rounded-lg text-sm font-semibold hover:bg-green-700 transition-colors">
+                <MessageCircle className="w-4 h-4" /> WhatsApp assistant (24 hours)
               </a>
 
               <div className="rounded-xl overflow-hidden border border-border mt-6">

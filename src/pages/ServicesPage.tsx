@@ -6,7 +6,7 @@ import { useSEO } from "@/hooks/useSEO";
 const fadeUp = { hidden: { opacity: 0, y: 30 }, visible: { opacity: 1, y: 0 } };
 
 const SERVICES = [
-  { icon: Heart, title: "Maternal, Reproductive & Child Health", desc: "Antenatal care, safe deliveries, postnatal support, family planning, post-abortion care, and youth-friendly sexual and reproductive health services. Led by our experienced registered midwife in partnership with Marie Stopes Uganda.", href: "/services/maternal-health", highlight: true },
+  { icon: Heart, title: "Maternal, Reproductive & Child Health", desc: "Antenatal care, safe deliveries, postnatal support, family planning, post-abortion care, and youth-friendly sexual and reproductive health services. Led by our experienced registered midwife.", href: "/services/maternal-health", highlight: true },
   { icon: Stethoscope, title: "Outpatient & Family Care", desc: "General consultations, diagnosis, and treatment for patients of all ages. Walk-in and planned visits for acute illness, chronic disease management, and preventive health.", href: "/services/outpatient-care", highlight: false },
   { icon: TestTube, title: "Laboratory & Diagnostics", desc: "On-site rapid diagnostic testing including malaria, HIV, syphilis, pregnancy, blood sugar, and H. Pylori. Results available same day.", href: "/services/lab-diagnostics", highlight: false },
   { icon: Pill, title: "Pharmacy", desc: "A well-stocked pharmacy with essential medicines for common conditions, maternal health, chronic disease, and paediatric care.", href: "/services/lab-diagnostics", highlight: false },
@@ -63,7 +63,7 @@ const ServicesPage = () => {
       <section className="py-16 bg-primary">
         <div className="container mx-auto px-6 text-center">
           <h2 className="text-2xl md:text-3xl font-heading font-bold text-white mb-4">Need Care? We're Here for You.</h2>
-          <p className="text-white/80 mb-6">Walk-ins welcome Monday to Saturday, 8 AM to 6 PM.</p>
+          <p className="text-white/80 mb-6">Walk-ins welcome. Every day, 8:00 am to 10:00 pm.</p>
           <div className="flex flex-wrap justify-center gap-4">
             <Link to="/contact" className="bg-white text-forest-dark px-6 py-3 rounded-lg font-semibold hover:bg-white/90 transition-colors">
               Book a Visit

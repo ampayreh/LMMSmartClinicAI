@@ -7,10 +7,10 @@ const WhatsAppButtonNew = () => {
 
   return (
     <motion.a
-      href="https://wa.me/256741008049"
+      href="https://wa.me/256704179650"
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="Chat on WhatsApp"
+      aria-label="WhatsApp assistant (24 hours): +256 704 179 650"
       initial={{ scale: 0, opacity: 0 }}
       animate={{ scale: 1, opacity: 1 }}
       transition={{ delay: 2, type: "spring" }}
@@ -27,7 +27,7 @@ const WhatsAppButtonNew = () => {
               exit={{ opacity: 0, x: 8 }}
               className="absolute right-14 bg-black/70 text-white text-xs px-2 py-1 rounded-full whitespace-nowrap"
             >
-              WhatsApp
+              WhatsApp assistant (24 hours): +256 704 179 650
             </motion.span>
           )}
         </AnimatePresence>

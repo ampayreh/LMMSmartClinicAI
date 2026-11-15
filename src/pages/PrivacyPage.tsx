@@ -18,7 +18,7 @@ const PrivacyPage = () => {
           <h2 className="text-xl font-heading font-bold text-foreground">4. Data Security</h2>
           <p>We implement appropriate measures to protect your personal information from unauthorized access, alteration, or disclosure.</p>
           <h2 className="text-xl font-heading font-bold text-foreground">5. Contact</h2>
-          <p>For questions about this privacy policy, contact us at admin@lyndamichellemed.com or +256 741 008 049.</p>
+          <p>For questions about this privacy policy, contact us at admin@lyndamichellemed.com or Front desk (call or WhatsApp): +256 741 008 049.</p>
         </div>
       </div>
     </section>

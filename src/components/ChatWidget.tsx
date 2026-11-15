@@ -3,7 +3,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { MessageCircle, X, Send } from "lucide-react";
 import ChatMessage from "./ChatMessage";
 import ChatSuggestions from "./ChatSuggestions";
-import { getAIResponse } from "@/lib/chatService";
+import { getAIResponse, UNAVAILABLE_MESSAGES } from "@/lib/chatService";
 
 type Message = { role: "user" | "assistant"; content: string };
 type Language = "en" | "lg" | null;
@@ -88,10 +88,7 @@ const ChatWidget = () => {
         const reply = await getAIResponse(updatedMessages, language);
         setMessages((prev) => [...prev, { role: "assistant", content: reply }]);
       } catch {
-        const errorMsg =
-          language === "lg"
-            ? "Nsonyiwa, waliwo obuzibu. Gezaako nate oba tuwandiikire ku WhatsApp ☎️ +256 741 008 049."
-            : "I'm having trouble right now. Please try again or WhatsApp us at ☎️ +256 741 008 049.";
+        const errorMsg = UNAVAILABLE_MESSAGES[language];
         setMessages((prev) => [
           ...prev,
           { role: "assistant", content: errorMsg },
@@ -150,7 +147,7 @@ const ChatWidget = () => {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 20, scale: 0.95 }}
             transition={{ duration: 0.25 }}
-            className="fixed overflow-hidden flex flex-col bg-bg-dark/95 backdrop-blur-xl border border-white/10 shadow-2xl md:z-50 md:bottom-[7rem] md:right-6 md:w-[380px] md:h-[80vh] md:max-h-[680px] md:rounded-2xl max-md:top-0 max-md:left-0 max-md:right-0 max-md:bottom-0 max-md:z-[70] max-md:rounded-none"
+            className="fixed overflow-hidden flex flex-col bg-bg-dark/95 backdrop-blur-xl border border-white/10 shadow-2xl sm:z-50 sm:bottom-[7rem] sm:right-6 sm:w-[380px] sm:h-[80vh] sm:max-h-[680px] sm:rounded-2xl max-sm:top-0 max-sm:left-0 max-sm:right-0 max-sm:bottom-0 max-sm:z-[70] max-sm:rounded-none"
             style={{ maxWidth: '100vw', WebkitOverflowScrolling: 'touch' }}
           >
             {/* Header */}
@@ -280,7 +277,7 @@ const ChatWidget = () => {
                         ? "Buuza ku mpeereza zaffe..."
                         : "Ask about hours, services, directions..."
                     }
-                    className="flex-1 min-w-0 bg-transparent text-text-primary text-sm placeholder:text-text-secondary/50 outline-none"
+                    className="flex-1 min-w-0 bg-transparent text-text-primary text-sm placeholder:text-text-primary outline-none"
                   />
                   <button
                     onClick={() => sendMessage(input)}

@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { ChevronDown } from "lucide-react";
-import heroImage from "@/assets/hero-consultation.png";
+import heroImage from "@/assets/hero-consultation.webp.asset.json";
 
 const HEADLINE = "Compassionate Healthcare for Every Family";
 const BLOBS = [
@@ -34,7 +34,7 @@ const Hero = () => (
       }}
     >
       <img
-        src={heroImage}
+        src={heroImage.url} width={1600} height={818}
         alt="Doctor consulting with a mother and child at Lynda Michelle Medical Centre"
         className="w-full h-full object-cover"
       />
@@ -58,7 +58,7 @@ const Hero = () => (
       }}
     >
       <img
-        src={heroImage}
+        src={heroImage.url} width={1600} height={818}
         alt="Doctor consulting with a mother and child at Lynda Michelle Medical Centre"
         className="w-full h-full object-cover"
       />

@@ -11,7 +11,7 @@ const PHASES = [
     phase: "Phase 0: Current Platform",
     status: "Active",
     desc: "The existing clinic at Plot 1246, Budo-Kimbejja serves as the operational foundation, delivering 8 core services, serving 9,700+ people, and demonstrating sustained community demand.",
-    items: ["Maternal & reproductive health services", "Outpatient consultations & pharmacy", "Laboratory & rapid diagnostics", "Community outreach & immunization", "Established partnerships with Marie Stopes Uganda & JMS"],
+    items: ["Maternal & reproductive health services", "Outpatient consultations & pharmacy", "Laboratory & rapid diagnostics", "Community outreach & immunization", "Established partnership with JMS"],
   },
   {
     phase: "Phase 1: Foundation & Systems",

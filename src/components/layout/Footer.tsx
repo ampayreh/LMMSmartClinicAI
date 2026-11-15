@@ -1,3 +1,4 @@
+import { OPENING_HOURS, PAYMENT_METHODS } from "@/lib/clinicInfo";
 import { Link } from "react-router-dom";
 import { MapPin, Phone, Mail, Clock } from "lucide-react";
 
@@ -74,9 +75,10 @@ const Footer = () => (
             </li>
             <li className="flex items-center gap-2.5 text-sm text-white/70">
               <Phone className="w-4 h-4 shrink-0 text-white/50" />
-              <div>
-                <a href="tel:+256741008049" className="hover:text-white transition-colors block">+256 741 008 049</a>
-                <a href="tel:+256772590967" className="hover:text-white transition-colors block">+256 772 590 967</a>
+              <div className="space-y-2">
+                <a href="https://wa.me/256704179650" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors block">WhatsApp assistant (24 hours): +256 704 179 650</a>
+                <a href="tel:+256741008049" className="hover:text-white transition-colors block">Front desk (call or WhatsApp): +256 741 008 049</a>
+                <a href="tel:+256772590967" className="hover:text-white transition-colors block">Emergencies: +256 772 590 967</a>
               </div>
             </li>
             <li className="flex items-center gap-2.5 text-sm text-white/70">
@@ -86,8 +88,8 @@ const Footer = () => (
             <li className="flex items-center gap-2.5 text-sm text-white/70">
               <Clock className="w-4 h-4 shrink-0 text-white/50" />
               <div>
-                <span className="block">Mon–Sat: 8:00 AM – 6:00 PM</span>
-                <span className="block">Sun: Emergency Only</span>
+                <span className="block">{OPENING_HOURS}</span>
+                <span className="block mt-2">Payments: {PAYMENT_METHODS[0]}, {PAYMENT_METHODS[1]} and {PAYMENT_METHODS[2]}</span>
               </div>
             </li>
           </ul>

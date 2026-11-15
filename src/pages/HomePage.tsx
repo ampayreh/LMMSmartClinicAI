@@ -2,8 +2,8 @@ import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { ArrowRight, Heart, Stethoscope, TestTube, Users, Shield, Clock, MapPin, Phone, ChevronRight } from "lucide-react";
 import { useSEO } from "@/hooks/useSEO";
-import heroImage from "@/assets/hero-consultation.png";
-import clinicImage from "@/assets/clinic-exterior.png";
+import heroImage from "@/assets/hero-consultation.webp.asset.json";
+import clinicImage from "@/assets/clinic-exterior.webp.asset.json";
 import founderImage from "@/assets/team-lydia.jpeg";
 
 const fadeUp = {
@@ -22,13 +22,13 @@ const STATS = [
   { value: "2012", label: "Established" },
   { value: "9,700+", label: "People Served" },
   { value: "8", label: "Core Services" },
-  { value: "6 Days", label: "Weekly Access" },
+  { value: "7 Days", label: "Weekly Access" },
 ];
 
-const PARTNERS = ["Marie Stopes Uganda", "Ministry of Health", "Joint Medical Stores", "Wakiso District Health"];
+const PARTNERS = ["Ministry of Health", "Joint Medical Stores", "Wakiso District Health"];
 
 const FAQ_PREVIEW = [
-  { q: "Do I need an appointment?", a: "No. Walk-in consultations are welcome Monday through Saturday, 8:00 AM to 6:00 PM. For planned visits, you may call ahead to reduce wait times." },
+  { q: "Do I need an appointment?", a: "No. Walk-in consultations are welcome. Every day, 8:00 am to 10:00 pm. For planned visits, you may call ahead to reduce wait times." },
   { q: "What should I bring to my first visit?", a: "Bring any previous medical records, a list of current medications, and a valid form of identification. For antenatal care, bring your ANC card if you have one." },
   { q: "Is maternal care available for first-time mothers?", a: "Absolutely. We provide comprehensive antenatal care, safe delivery services, and postnatal follow-up. Our experienced midwife will guide you through every step." },
   { q: "How do I reach the clinic?", a: "We are located at Plot 1246, Budo-Kimbejja, Nsangi Sub-County, Wakiso District. The clinic is accessible from Buddo, Kyengera, and surrounding areas." },
@@ -46,7 +46,7 @@ const HomePage = () => {
       {/* Hero */}
       <section className="relative bg-forest-dark overflow-hidden">
         <div className="absolute inset-0">
-          <img src={heroImage} alt="Healthcare consultation at Lynda Michelle Medical Centre" className="w-full h-full object-cover opacity-70" />
+          <img src={heroImage.url} width={1600} height={818} alt="Healthcare consultation at Lynda Michelle Medical Centre" className="w-full h-full object-cover opacity-70" />
           <div className="absolute inset-0 bg-gradient-to-r from-forest-dark via-forest-dark/85 to-forest-dark/35" />
         </div>
         <div className="relative container mx-auto px-6 py-24 md:py-32 lg:py-40">
@@ -95,7 +95,7 @@ const HomePage = () => {
               Comprehensive Healthcare, Close to Home
             </h2>
             <p className="text-muted-foreground mt-4 leading-relaxed">
-              At the heart of our mission is the health of mothers and children. We provide comprehensive antenatal care, safe deliveries, family planning, postnatal support, and youth-friendly sexual and reproductive health services, all led by our experienced midwife in partnership with Marie Stopes Uganda.
+              At the heart of our mission is the health of mothers and children. We provide comprehensive antenatal care, safe deliveries, family planning, postnatal support, and youth-friendly sexual and reproductive health services, all led by our experienced midwife.
             </p>
           </motion.div>
 
@@ -137,7 +137,7 @@ const HomePage = () => {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp}>
               <div className="relative">
-                <img src={founderImage} alt="Lydia Idah Tugumisirize, Founder of Lynda Michelle Medical Centre" className="w-full max-w-md rounded-xl shadow-lg" />
+                <img src={founderImage} loading="lazy" alt="Lydia Idah Tugumisirize, Founder of Lynda Michelle Medical Centre" className="w-full max-w-md rounded-xl shadow-lg" />
                 <div className="absolute -bottom-4 -right-4 bg-primary text-primary-foreground px-4 py-2 rounded-lg text-sm font-semibold shadow-md">
                   Founder & Senior Midwife
                 </div>
@@ -175,7 +175,7 @@ const HomePage = () => {
                 Maternal & Reproductive Health
               </h2>
               <p className="text-muted-foreground leading-relaxed mb-6">
-                At the heart of our mission is the health of mothers and children. We provide comprehensive antenatal care, safe deliveries, family planning, postnatal support, and youth-friendly sexual and reproductive health services, all led by our experienced midwife in partnership with Marie Stopes Uganda.
+                At the heart of our mission is the health of mothers and children. We provide comprehensive antenatal care, safe deliveries, family planning, postnatal support, and youth-friendly sexual and reproductive health services, all led by our experienced midwife.
               </p>
               <ul className="space-y-3 mb-6">
                 {["Antenatal care and safe deliveries", "Family planning counseling and methods", "Postnatal and post-abortion care", "Youth-friendly SRH services"].map((item) => (
@@ -190,7 +190,7 @@ const HomePage = () => {
               </Link>
             </motion.div>
             <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp} transition={{ delay: 0.15 }}>
-              <img src={clinicImage} alt="Lynda Michelle Medical Centre facility in Budo-Kimbejja" className="w-full rounded-xl shadow-lg" />
+              <img src={clinicImage.url} width={1600} height={873} loading="lazy" alt="Lynda Michelle Medical Centre facility in Budo-Kimbejja" className="w-full rounded-xl shadow-lg" />
             </motion.div>
           </div>
         </div>
@@ -213,7 +213,7 @@ const HomePage = () => {
             {[
               { title: "Community Health Education", desc: "Immunization-day outreach, health talks, and preventive care education for families and community groups." },
               { title: "Home-Based Care", desc: "Reaching elderly, homebound, and post-delivery patients through our domiciliary heritage and community health model." },
-              { title: "Partnership Model", desc: "Collaborating with Marie Stopes Uganda, the Ministry of Health, and district health teams to extend quality services." },
+              { title: "Partnership Model", desc: "Collaborating with the Ministry of Health and district health teams to extend quality services." },
             ].map((item, i) => (
               <motion.div key={item.title} initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp} transition={{ delay: i * 0.1 }} className="bg-white/10 border border-white/10 rounded-xl p-6 backdrop-blur-sm">
                 <h3 className="text-lg font-semibold text-white mb-2">{item.title}</h3>
@@ -303,7 +303,7 @@ const HomePage = () => {
               Ready to Visit Us?
             </h2>
             <p className="text-white/70 mb-8 leading-relaxed">
-              Walk-ins welcome Monday through Saturday. Call ahead or WhatsApp us to prepare for your visit.
+              Walk-ins welcome. Every day, 8:00 am to 10:00 pm. Call ahead or WhatsApp us to prepare for your visit.
             </p>
             <div className="flex flex-wrap justify-center gap-4 mb-8">
               <Link to="/contact" className="inline-flex items-center gap-2 bg-white text-forest-dark px-6 py-3 rounded-lg font-semibold hover:bg-white/90 transition-colors">
@@ -315,8 +315,8 @@ const HomePage = () => {
             </div>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-6 text-sm text-white/60">
               <span className="flex items-center gap-2"><MapPin className="w-4 h-4" /> Budo-Kimbejja, Nsangi</span>
-              <span className="flex items-center gap-2"><Phone className="w-4 h-4" /> +256 741 008 049</span>
-              <span className="flex items-center gap-2"><Clock className="w-4 h-4" /> Mon–Sat, 8AM–6PM</span>
+              <span className="flex items-center gap-2"><Phone className="w-4 h-4" /> Front desk (call or WhatsApp): +256 741 008 049</span>
+              <span className="flex items-center gap-2"><Clock className="w-4 h-4" /> Every day, 8:00 am to 10:00 pm</span>
             </div>
           </motion.div>
         </div>

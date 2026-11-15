@@ -99,8 +99,9 @@ const Navbar = () => {
               transition={{ delay: 0.5 }}
               className="mt-6 text-center text-white/60 text-sm space-y-1"
             >
-              <p>+256 741 008 049 (WhatsApp)</p>
-              <p>+256 772 590 967</p>
+              <p><a href="https://wa.me/256704179650">WhatsApp assistant (24 hours): +256 704 179 650</a></p>
+              <p>Front desk (call or WhatsApp): +256 741 008 049</p>
+              <p>Emergencies: +256 772 590 967</p>
               <p>admin@lyndamichellemed.com</p>
             </motion.div>
           </motion.div>

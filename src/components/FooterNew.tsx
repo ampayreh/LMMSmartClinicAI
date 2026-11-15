@@ -61,8 +61,9 @@ const FooterNew = () => (
       <div>
         <h4 className="text-sm font-semibold uppercase tracking-wider text-text-primary mb-4">Contact</h4>
         <div className="space-y-2 text-sm text-text-secondary">
-          <p>+256 741 008 049 <span className="text-text-secondary/50">(WhatsApp)</span></p>
-          <p>+256 772 590 967 <span className="text-text-secondary/50">(Founder)</span></p>
+          <p><a href="https://wa.me/256704179650">WhatsApp assistant (24 hours): +256 704 179 650</a></p>
+          <p>Front desk (call or WhatsApp): +256 741 008 049</p>
+          <p>Emergencies: +256 772 590 967</p>
           <p>admin@lyndamichellemed.com</p>
           <p>Plot 1246, Budo-Kimbejja, Nsangi, Wakiso District</p>
         </div>

@@ -7,10 +7,10 @@ const fadeUp = { hidden: { opacity: 0, y: 30 }, visible: { opacity: 1, y: 0 } };
 
 const FAQS = [
   { cat: "Visiting Us", items: [
-    { q: "Do I need an appointment?", a: "No. Walk-in consultations are welcome Monday through Saturday, 8:00 AM to 6:00 PM. For planned visits or maternal care, you may call ahead on +256 741 008 049 to reduce wait times." },
+    { q: "Do I need an appointment?", a: "No. Walk-in consultations are welcome. Every day, 8:00 am to 10:00 pm. For planned visits or maternal care, you may contact our Front desk (call or WhatsApp): +256 741 008 049 to reduce wait times." },
     { q: "What should I bring to my first visit?", a: "Bring any previous medical records, a list of current medications, and a valid ID. For antenatal care, bring your ANC card if you have one." },
-    { q: "How do I get to the clinic?", a: "We are located at Plot 1246, Budo-Kimbejja, Nsangi Sub-County, Wakiso District. We are accessible from Buddo, Kyengera, and the surrounding Nsangi area. WhatsApp us at +256 741 008 049 for directions." },
-    { q: "Do you accept walk-ins on Sundays?", a: "Sunday services are limited to emergency cases only. For non-urgent needs, please visit us Monday through Saturday." },
+    { q: "How do I get to the clinic?", a: "We are located at Plot 1246, Budo-Kimbejja, Nsangi Sub-County, Wakiso District. We are accessible from Buddo, Kyengera, and the surrounding Nsangi area. For directions, contact our Front desk (call or WhatsApp): +256 741 008 049 for directions." },
+    { q: "Do you accept walk-ins on Sundays?", a: "Yes. Walk-ins are welcome. Every day, 8:00 am to 10:00 pm." },
   ]},
   { cat: "Maternal & Family Planning", items: [
     { q: "Is maternal care available for first-time mothers?", a: "Yes. We provide comprehensive antenatal care for first-time and experienced mothers, including health checks, counseling, nutrition guidance, and delivery preparation." },
@@ -23,9 +23,9 @@ const FAQS = [
     { q: "Do you perform surgeries?", a: "We perform minor surgical procedures such as wound care, suturing, and abscess drainage. For major surgeries, we refer patients to partner facilities." },
   ]},
   { cat: "Payments & Practical", items: [
-    { q: "What payment methods do you accept?", a: "We accept cash and mobile money. Please confirm specific payment options at the front desk when you arrive." },
+    { q: "What payment methods do you accept?", a: "We accept cash, MTN Mobile Money and Airtel Money. Please confirm specific payment options at the front desk when you arrive." },
     { q: "Do you offer outreach or home visits?", a: "Yes. We conduct community health education, immunization outreach, and home-based care visits for elderly, homebound, and post-delivery patients." },
-    { q: "Can I reach you on WhatsApp?", a: "Yes. You can WhatsApp us at +256 741 008 049 for inquiries, directions, or to prepare for your visit." },
+    { q: "Can I reach you on WhatsApp?", a: "Yes. You can For directions, contact our Front desk (call or WhatsApp): +256 741 008 049 for inquiries, directions, or to prepare for your visit." },
   ]},
 ];
 

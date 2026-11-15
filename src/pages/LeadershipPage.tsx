@@ -41,7 +41,7 @@ const LeadershipPage = () => {
               <motion.div key={m.name} initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp} transition={{ delay: i * 0.08 }} className="bg-card border border-border rounded-xl overflow-hidden">
                 <div className="aspect-[4/5] bg-muted flex items-center justify-center">
                   {m.image ? (
-                    <img src={m.image} alt={m.name} className="w-full h-full object-cover" />
+                    <img src={m.image} alt={m.name} loading="lazy" className="w-full h-full object-cover" />
                   ) : (
                     <span className="text-4xl font-heading font-bold text-muted-foreground/30">{m.name.split(" ").map(n => n[0]).join("")}</span>
                   )}

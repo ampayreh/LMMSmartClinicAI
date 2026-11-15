@@ -33,7 +33,7 @@ const LabDiagnosticsPage = () => {
                 </li>
               ))}
             </ul>
-            <p className="text-sm text-muted-foreground">Results are typically available the same day. All testing follows standard clinical protocols. HIV testing is confidential, with counseling support available through our partnership with PEPFAR-supported programmes. [VERIFY CURRENT RELATIONSHIP]</p>
+            <p className="text-sm text-muted-foreground">Results are typically available the same day. All testing follows standard clinical protocols. HIV testing is confidential, with counseling support available.</p>
           </motion.div>
 
           <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp} className="bg-card border border-border rounded-xl p-6 md:p-8">

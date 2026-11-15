@@ -1,9 +1,9 @@
 import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
 import { ArrowRight } from "lucide-react";
-import clinicImg from "@/assets/clinic-exterior.png";
+import clinicImg from "@/assets/clinic-exterior.webp.asset.json";
 
-const PARTNERS = ["Marie Stopes", "PEPFAR", "USAID", "JMS"];
+const PARTNERS = ["JMS"];
 
 const About = () => {
   const ref = useRef<HTMLDivElement>(null);
@@ -23,7 +23,7 @@ const About = () => {
           className="relative"
         >
           <div className="rounded-3xl overflow-hidden aspect-[4/5] relative">
-            <img src={clinicImg} alt="Lynda Michelle Medical Centre" className="w-full h-full object-cover" loading="lazy" />
+            <img src={clinicImg.url} width={1600} height={873} alt="Lynda Michelle Medical Centre" className="w-full h-full object-cover" loading="lazy" />
           </div>
           <div className="absolute bottom-6 left-6 bg-white/10 backdrop-blur-md border border-white/10 rounded-2xl px-5 py-4">
             <span className="block text-lg font-bold text-amber-accent">Est. 2012</span>
@@ -46,7 +46,7 @@ const About = () => {
             Lynda Michelle Medical Centre was established in 2012 to bridge the gap in accessible, quality healthcare for families in Budo-Kimbejja, Nsangi, and the wider Wakiso District. What began as a small outpatient clinic has grown into a trusted community health provider offering eight core services.
           </p>
           <p className="mt-4 text-text-secondary leading-relaxed">
-            In partnership with Marie Stopes International, PEPFAR, USAID, and JMS, we deliver maternal health services, HIV testing, immunization programs, and community health education. Our team of dedicated professionals works every day to ensure that no family in our community goes without essential medical care.
+            In partnership with JMS, we deliver maternal health services, HIV testing, immunization programs, and community health education. Our team of dedicated professionals works every day to ensure that no family in our community goes without essential medical care.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-3">

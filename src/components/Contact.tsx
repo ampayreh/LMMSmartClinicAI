@@ -1,3 +1,4 @@
+import { OPENING_HOURS } from "@/lib/clinicInfo";
 import { motion } from "framer-motion";
 import { MapPin, Phone, Mail, Clock } from "lucide-react";
 import { useState } from "react";
@@ -41,8 +42,9 @@ const Contact = () => {
           >
             {[
               { icon: MapPin, label: "Visit Us", value: "Plot 1246, Budo-Kimbejja, Nsangi, Wakiso District, Uganda" },
-              { icon: Phone, label: "WhatsApp", value: "+256 741 008 049" },
-              { icon: Phone, label: "Founder / Senior Midwife", value: "+256 772 590 967" },
+              { icon: Phone, label: "WhatsApp assistant (24 hours)", value: "+256 704 179 650", href: "https://wa.me/256704179650" },
+              { icon: Phone, label: "Front desk (call or WhatsApp)", value: "+256 741 008 049" },
+              { icon: Phone, label: "Emergencies", value: "+256 772 590 967" },
               { icon: Mail, label: "Email Us", value: "admin@lyndamichellemed.com" },
             ].map((c) => (
               <div key={c.label} className="flex items-start gap-4">
@@ -51,7 +53,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <p className="text-sm font-semibold text-text-primary">{c.label}</p>
-                  <p className="text-sm text-text-secondary mt-1">{c.value}</p>
+                  {c.href ? <a href={c.href} className="text-sm text-text-secondary mt-1 block">{c.value}</a> : <p className="text-sm text-text-secondary mt-1">{c.value}</p>}
                 </div>
               </div>
             ))}
@@ -63,8 +65,7 @@ const Contact = () => {
                 <Clock className="w-5 h-5 text-teal-primary" />
               </div>
               <div>
-                <p className="text-sm text-text-secondary">Monday–Saturday: 8:00 AM – 6:00 PM</p>
-                <p className="text-sm text-text-secondary">Sunday: Emergency Services Only</p>
+                <p className="text-sm text-text-secondary">{OPENING_HOURS}</p>
               </div>
             </div>
 
