@@ -14,7 +14,7 @@ export default {
     },
     extend: {
       fontFamily: {
-        heading: ['"Playfair Display"', 'serif'],
+        heading: ['"Plus Jakarta Sans"', 'sans-serif'],
         body: ['"Inter"', 'sans-serif'],
       },
       colors: {
@@ -57,6 +57,10 @@ export default {
           dark: "hsl(var(--forest-dark))",
         },
         gold: "hsl(var(--gold))",
+        mint: "hsl(var(--mint))",
+        blush: "hsl(var(--blush))",
+        rose: "hsl(var(--rose))",
+        slate: "hsl(var(--slate))",
         earth: "hsl(var(--earth))",
         cream: "hsl(var(--cream))",
         charcoal: "hsl(var(--charcoal))",

@@ -4,52 +4,57 @@
 
 @layer base {
   :root {
-    --background: 42 30% 97%;
-    --foreground: 200 18% 15%;
+    --background: 33 60% 97%;
+    --foreground: 186 45% 12%;
 
     --card: 0 0% 100%;
-    --card-foreground: 200 18% 15%;
+    --card-foreground: 186 45% 12%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 200 18% 15%;
+    --popover-foreground: 186 45% 12%;
 
-    --primary: 162 48% 26%;
+    --primary: 185 72% 19%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 38 65% 52%;
-    --secondary-foreground: 200 18% 15%;
+    --secondary: 349 73% 83%;
+    --secondary-foreground: 185 72% 19%;
 
-    --muted: 42 15% 93%;
-    --muted-foreground: 200 10% 45%;
+    --muted: 176 30% 93%;
+    --muted-foreground: 187 9% 37%;
 
-    --accent: 16 50% 45%;
+    --accent: 348 44% 50%;
     --accent-foreground: 0 0% 100%;
 
     --destructive: 0 72% 51%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 42 12% 88%;
-    --input: 42 12% 88%;
-    --ring: 162 48% 26%;
+    --border: 176 20% 86%;
+    --input: 176 20% 86%;
+    --ring: 185 72% 19%;
 
     --radius: 0.5rem;
 
-    --forest: 162 48% 26%;
-    --forest-light: 162 40% 35%;
-    --forest-dark: 162 55% 18%;
-    --gold: 38 65% 52%;
-    --earth: 16 50% 45%;
-    --cream: 42 30% 97%;
-    --charcoal: 200 18% 15%;
+    --forest: 185 72% 19%;
+    --forest-light: 185 55% 28%;
+    --forest-dark: 186 75% 13%;
+    --gold: 349 73% 83%;
+    --earth: 348 44% 50%;
+    --cream: 33 60% 97%;
+    --charcoal: 186 45% 12%;
+
+    --mint: 176 30% 81%;
+    --blush: 349 73% 83%;
+    --rose: 348 44% 50%;
+    --slate: 187 9% 39%;
 
     --sidebar-background: 0 0% 100%;
-    --sidebar-foreground: 200 18% 15%;
-    --sidebar-primary: 162 48% 26%;
+    --sidebar-foreground: 186 45% 12%;
+    --sidebar-primary: 185 72% 19%;
     --sidebar-primary-foreground: 0 0% 100%;
     --sidebar-accent: 42 15% 93%;
     --sidebar-accent-foreground: 200 18% 15%;
     --sidebar-border: 42 12% 88%;
-    --sidebar-ring: 162 48% 26%;
+    --sidebar-ring: 185 72% 19%;
   }
 }
 
@@ -86,10 +91,10 @@
   height: 4px;
   background: repeating-linear-gradient(
     90deg,
-    hsl(162, 48%, 26%) 0px, hsl(162, 48%, 26%) 24px,
-    hsl(38, 65%, 52%) 24px, hsl(38, 65%, 52%) 48px,
-    hsl(16, 50%, 45%) 48px, hsl(16, 50%, 45%) 72px,
-    hsl(162, 40%, 35%) 72px, hsl(162, 40%, 35%) 96px
+    hsl(185, 72%, 19%) 0px, hsl(185, 72%, 19%) 24px,
+    hsl(349, 73%, 83%) 24px, hsl(349, 73%, 83%) 48px,
+    hsl(348, 44%, 50%) 48px, hsl(348, 44%, 50%) 72px,
+    hsl(176, 30%, 81%) 72px, hsl(176, 30%, 81%) 96px
   );
 }
 
