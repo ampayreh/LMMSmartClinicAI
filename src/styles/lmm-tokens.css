@@ -1,0 +1,94 @@
+/* LMM brand tokens, from the Lynda Michelle Medical Centre brand book.
+   Import once in src/index.css:  @import "./styles/lmm-tokens.css";
+   Load Outfit in index.html:
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+*/
+
+:root {
+  /* Base palette: every value traces to the logo kit */
+  --lmm-teal-700: #0E4F55;
+  --lmm-rose-500: #B8475E;
+  --lmm-blush-200: #F2B5C0;
+  --lmm-cream-50: #FBF7F2;
+  --lmm-white: #FFFFFF;
+  --lmm-slate-600: #5B6B6D;
+  --lmm-mint-200: #BFDCDA;
+
+  /* Semantic tokens, light theme (cream ground) is the default */
+  --lmm-surface: var(--lmm-cream-50);
+  --lmm-ink: var(--lmm-teal-700);
+  --lmm-ink-muted: var(--lmm-slate-600);
+  --lmm-accent: var(--lmm-rose-500);
+  --lmm-brand-fill: var(--lmm-teal-700);
+  --lmm-on-brand-fill: var(--lmm-white);
+  --lmm-success: #2E6B3F;
+  --lmm-warning: #8A5300;
+  --lmm-error: #A3202A;
+
+  /* Type */
+  --lmm-font-sans: "Outfit", system-ui, sans-serif;
+  --lmm-text-display: 48px;
+  --lmm-text-h1: 32px;
+  --lmm-text-h2: 24px;
+  --lmm-text-h3: 20px;
+  --lmm-text-body: 16px;
+  --lmm-text-small: 14px;
+  --lmm-text-caption: 13px;
+
+  /* Spacing, 4px base */
+  --lmm-space-1: 4px;
+  --lmm-space-2: 8px;
+  --lmm-space-4: 16px;
+  --lmm-space-6: 24px;
+  --lmm-space-12: 48px;
+
+  /* Shape */
+  --lmm-radius-sm: 6px;   /* controls */
+  --lmm-radius-md: 12px;  /* cards */
+  --lmm-radius-badge: 22%;
+  --lmm-radius-full: 9999px;
+}
+
+/* Reversed theme: put this class on any section with a teal ground.
+   Never use rose or slate on teal, or blush or mint on cream. */
+.lmm-reversed {
+  --lmm-surface: var(--lmm-teal-700);
+  --lmm-ink: var(--lmm-white);
+  --lmm-ink-muted: var(--lmm-mint-200);
+  --lmm-accent: var(--lmm-blush-200);
+  --lmm-brand-fill: var(--lmm-white);
+  --lmm-on-brand-fill: var(--lmm-teal-700);
+  --lmm-success: #A6E3B4;
+  --lmm-warning: #F5CD74;
+  --lmm-error: #FFC9B8;
+  background-color: var(--lmm-surface);
+  color: var(--lmm-ink);
+}
+
+body {
+  font-family: var(--lmm-font-sans);
+  font-weight: 400;
+  font-size: var(--lmm-text-body);
+  background-color: var(--lmm-surface);
+  color: var(--lmm-ink);
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--lmm-font-sans);
+  font-weight: 500;
+  color: var(--lmm-ink);
+}
+
+/* Descriptor style: short labels only, never sentences */
+.lmm-descriptor {
+  font-weight: 300;
+  text-transform: lowercase;
+  letter-spacing: 0.3em;
+  color: var(--lmm-ink-muted);
+}
+
+a {
+  color: var(--lmm-accent);
+}
