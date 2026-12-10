@@ -1,4 +1,5 @@
 import { OPENING_HOURS, PAYMENT_METHODS } from "@/lib/clinicInfo";
+import footerLogo from "@/assets/lmm-footer-logo.svg.asset.json";
 import { Link } from "react-router-dom";
 import { MapPin, Phone, Mail, Clock } from "lucide-react";
 
@@ -27,10 +28,14 @@ const Footer = () => (
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-8">
         {/* Brand */}
         <div className="space-y-4">
-          <div>
-            <span className="text-2xl font-heading font-bold text-white">LMM</span>
-            <p className="text-sm text-white/60 mt-1">Lynda Michelle Medical Centre</p>
-          </div>
+          <img
+            src={footerLogo.url}
+            width={791}
+            height={200}
+            alt="Lynda Michelle Medical Centre"
+            loading="lazy"
+            className="h-10 w-auto max-w-full sm:h-11"
+          />
           <p className="text-sm text-white/70 leading-relaxed">
             Providing compassionate, family-centered healthcare to Budo-Kimbejja and the wider
             Nsangi community since 2012. Founder-led. Woman-led. Community-rooted.
