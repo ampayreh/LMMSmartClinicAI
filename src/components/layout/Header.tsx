@@ -2,6 +2,7 @@ import { useState, useEffect, useRef } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
 import { Menu, X, ChevronDown, Phone } from "lucide-react";
+import headerLogo from "@/assets/lmm-header-logo.svg.asset.json";
 
 const NAV_ITEMS = [
   {
@@ -73,12 +74,14 @@ const Header = () => {
         }`}
       >
         <div className="container mx-auto px-6 flex items-center justify-between h-16 lg:h-[72px]">
-          <Link to="/" className="flex items-center gap-2.5 shrink-0">
-            <span className="text-2xl font-heading font-bold text-primary">LMM</span>
-            <div className="hidden sm:block leading-tight">
-              <span className="text-sm font-semibold text-foreground block">Lynda Michelle</span>
-              <span className="text-xs text-muted-foreground block">Medical Centre</span>
-            </div>
+          <Link to="/" aria-label="Lynda Michelle Medical Centre home" className="flex items-center shrink-0">
+            <img
+              src={headerLogo.url}
+              width={791}
+              height={200}
+              alt="Lynda Michelle Medical Centre"
+              className="h-10 w-auto sm:h-11 lg:h-12"
+            />
           </Link>
 
           {/* Desktop nav */}
