@@ -25,6 +25,7 @@ export type Database = {
           transcript_excerpt: string | null
           trigger_reason: string
         }
+        ComputedFields: never
         Insert: {
           acknowledged_at?: string | null
           acknowledged_by?: string | null
@@ -62,6 +63,7 @@ export type Database = {
           unit_price_ugx: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           brand_name?: string | null
           category: string
@@ -71,7 +73,7 @@ export type Database = {
           in_stock?: boolean
           notes?: string | null
           pack_size?: string | null
-          search_vector?: unknown
+          search_vector?: never
           strength?: string | null
           unit_price_ugx: number
           updated_at?: string
@@ -85,7 +87,7 @@ export type Database = {
           in_stock?: boolean
           notes?: string | null
           pack_size?: string | null
-          search_vector?: unknown
+          search_vector?: never
           strength?: string | null
           unit_price_ugx?: number
           updated_at?: string
@@ -120,7 +122,7 @@ export type Database = {
           isSetofReturn: true
         }
       }
-      show_limit: { Args: never; Returns: number }
+      show_limit: { Args: Record<PropertyKey, never>; Returns: number }
       show_trgm: { Args: { "": string }; Returns: string[] }
     }
     Enums: {
