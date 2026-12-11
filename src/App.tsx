@@ -7,6 +7,7 @@ import { lazy, Suspense } from "react";
 import Layout from "@/components/layout/Layout";
 
 const HomePage = lazy(() => import("./pages/HomePage"));
+const ServiceDetailPage = lazy(() => import("./pages/ServiceDetailPage"));
 const ServicesPage = lazy(() => import("./pages/ServicesPage"));
 const MaternalHealthPage = lazy(() => import("./pages/MaternalHealthPage"));
 const OutpatientCarePage = lazy(() => import("./pages/OutpatientCarePage"));
@@ -46,6 +47,7 @@ const App = () => (
           <Routes>
             <Route element={<Layout><HomePage /></Layout>} path="/" />
             <Route element={<Layout><ServicesPage /></Layout>} path="/services" />
+            <Route element={<Layout><ServiceDetailPage /></Layout>} path="/services/:serviceSlug" />
             <Route element={<Layout><MaternalHealthPage /></Layout>} path="/services/maternal-health" />
             <Route element={<Layout><OutpatientCarePage /></Layout>} path="/services/outpatient-care" />
             <Route element={<Layout><LabDiagnosticsPage /></Layout>} path="/services/lab-diagnostics" />

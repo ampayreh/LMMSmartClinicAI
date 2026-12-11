@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
-import { ArrowRight, CheckCircle } from "lucide-react";
+import { ArrowRight, CheckCircle } from "@/components/BrandIcons";
+
 import { useSEO } from "@/hooks/useSEO";
 
 const fadeUp = { hidden: { opacity: 0, y: 30 }, visible: { opacity: 1, y: 0 } };
@@ -33,11 +34,11 @@ const LabDiagnosticsPage = () => {
                 </li>
               ))}
             </ul>
-            <p className="text-sm text-muted-foreground">Results are typically available the same day. All testing follows standard clinical protocols. HIV testing is confidential, with counseling support available.</p>
+            <p className="text-sm text-muted-foreground">Results are typically available the same day. All testing follows standard clinical protocols. HIV testing is confidential, with counselling support available.</p>
           </motion.div>
 
           <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp} className="bg-card border border-border rounded-xl p-6 md:p-8">
-            <h2 className="text-xl font-heading font-bold text-foreground mb-4">Pharmacy</h2>
+            <h2 className="text-xl font-heading font-bold text-foreground mb-4">Drug sales (pharmacy)</h2>
             <p className="text-sm text-muted-foreground mb-4 leading-relaxed">Our on-site pharmacy stocks essential medicines for common conditions, maternal health, chronic disease, paediatric care, and pain management. Medicines are sourced through Joint Medical Stores and other approved suppliers.</p>
             <h3 className="text-sm font-semibold text-foreground mb-2">Categories Available:</h3>
             <ul className="grid sm:grid-cols-2 gap-2">
@@ -49,6 +50,7 @@ const LabDiagnosticsPage = () => {
             </ul>
           </motion.div>
 
+          <div className="bg-card border border-border rounded-xl p-6"><h2>Ultrasound scan</h2><p className="mt-4 text-muted-foreground">Ultrasound uses sound waves to create images inside your body. Please contact the front desk about availability and how to prepare.</p><Link to="/services/ultrasound" className="text-primary inline-flex mt-4">About ultrasound scans</Link></div>
           <div className="text-center mt-8">
             <Link to="/contact" className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-6 py-3 rounded-lg font-semibold hover:bg-forest-light transition-colors">
               Book a Visit <ArrowRight className="w-4 h-4" />

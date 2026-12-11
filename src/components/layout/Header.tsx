@@ -1,20 +1,17 @@
+import { LMM_SERVICES } from "@/lib/lmmServices";
+import { useSiteLanguage } from "@/lib/siteLanguage";
 import { useState, useEffect, useRef } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
-import { Menu, X, ChevronDown, Phone } from "lucide-react";
+import { Phone } from "@/components/BrandIcons";
+import { Menu, X, ChevronDown } from "lucide-react";
 import headerLogo from "@/assets/lmm-header-logo.svg.asset.json";
 
 const NAV_ITEMS = [
   {
     label: "Services",
     href: "/services",
-    children: [
-      { label: "All Services", href: "/services" },
-      { label: "Maternal & Reproductive Health", href: "/services/maternal-health" },
-      { label: "Outpatient & Family Care", href: "/services/outpatient-care" },
-      { label: "Lab, Diagnostics & Pharmacy", href: "/services/lab-diagnostics" },
-      { label: "Community Outreach", href: "/services/community-outreach" },
-    ],
+    children: [{ label: "All Services", href: "/services" }, ...LMM_SERVICES.map(s => ({ label: s.title, href: `/services/${s.slug}` }))],
   },
   {
     label: "About",
@@ -32,6 +29,7 @@ const NAV_ITEMS = [
 ];
 
 const Header = () => {
+  const { language, setLanguage, t } = useSiteLanguage();
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
@@ -85,10 +83,10 @@ const Header = () => {
           </Link>
 
           {/* Desktop nav */}
-          <nav className="hidden lg:flex items-center gap-1">
+          <nav className="hidden xl:flex items-center gap-1">
             {NAV_ITEMS.map((item) => (
               <div
-                key={item.label}
+                key={t(item.label)}
                 className="relative"
                 onMouseEnter={() => item.children && openDropdown(item.label)}
                 onMouseLeave={() => item.children && closeDropdown()}
@@ -101,7 +99,7 @@ const Header = () => {
                       : "text-foreground/80 hover:text-primary hover:bg-primary/5"
                   }`}
                 >
-                  {item.label}
+                  {t(item.label)}
                   {item.children && <ChevronDown className="w-3.5 h-3.5" />}
                 </Link>
 
@@ -122,7 +120,7 @@ const Header = () => {
                             : "text-foreground/80 hover:text-primary hover:bg-muted"
                         }`}
                       >
-                        {child.label}
+                        {t(child.label)}
                       </Link>
                     ))}
                   </motion.div>
@@ -132,23 +130,25 @@ const Header = () => {
           </nav>
 
           <div className="flex items-center gap-3 shrink-0">
+            <div className="lmm-language-switch" role="group" aria-label="Website language"><button onClick={() => setLanguage("en")} aria-pressed={language === "en"} lang="en">EN</button><span aria-hidden="true">/</span><button onClick={() => setLanguage("lg")} aria-pressed={language === "lg"} lang="lg">LG</button></div>
             <details className="hidden md:block relative text-sm">
               <summary className="cursor-pointer flex items-center gap-1.5 text-muted-foreground hover:text-primary"><Phone className="w-3.5 h-3.5" /> Contact <ChevronDown className="w-3.5 h-3.5" /></summary>
               <div className="absolute right-0 top-full mt-3 w-72 bg-popover text-popover-foreground border border-border rounded-lg shadow-lg p-4 space-y-3">
                 <a href="https://wa.me/256704179650" target="_blank" rel="noopener noreferrer" className="block">WhatsApp assistant (24 hours): +256 704 179 650</a>
                 <a href="tel:+256741008049" className="block">Front desk (call or WhatsApp): +256 741 008 049</a>
-                <a href="tel:+256772590967" className="block">Emergencies: +256 772 590 967</a>
+                <a href="https://wa.me/256741008049" className="block">Front desk WhatsApp</a>
+                <a href="mailto:admin@lyndamichellemed.com" className="block">Email: admin@lyndamichellemed.com</a>
               </div>
             </details>
             <Link
               to="/contact"
-              className="hidden lg:inline-flex bg-primary text-primary-foreground px-5 py-2.5 rounded-lg text-sm font-semibold hover:bg-forest-light transition-colors"
+              className="hidden xl:inline-flex bg-primary text-primary-foreground px-5 py-2.5 rounded-lg text-sm font-semibold hover:bg-forest-light transition-colors"
             >
               Book a Visit
             </Link>
             <button
               onClick={() => setMobileOpen((p) => !p)}
-              className="lg:hidden flex items-center justify-center w-10 h-10 rounded-lg hover:bg-muted transition-colors"
+              className="xl:hidden flex items-center justify-center w-10 h-10 rounded-lg hover:bg-muted transition-colors"
               aria-label="Toggle menu"
               aria-expanded={mobileOpen}
             >
@@ -167,9 +167,10 @@ const Header = () => {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.2 }}
-            className="fixed inset-0 z-[55] bg-white pt-16 overflow-y-auto"
+            className="fixed inset-0 z-[55] bg-background pt-16 pb-24 overflow-y-auto"
           >
             <div className="container mx-auto px-6 py-8 space-y-2">
+              <button className="flex items-center gap-2 ml-auto p-2" onClick={() => setMobileOpen(false)} aria-label="Close menu"><X className="w-6 h-6" />{t("Close menu")}</button>
               <Link
                 to="/"
                 className="block px-4 py-3 text-lg font-medium text-foreground hover:text-primary rounded-lg hover:bg-muted transition-colors"
@@ -177,7 +178,7 @@ const Header = () => {
                 Home
               </Link>
               {NAV_ITEMS.map((item) => (
-                <div key={item.label}>
+                <div key={t(item.label)}>
                   {item.children ? (
                     <>
                       <button
@@ -186,7 +187,7 @@ const Header = () => {
                         }
                         className="flex items-center justify-between w-full px-4 py-3 text-lg font-medium text-foreground hover:text-primary rounded-lg hover:bg-muted transition-colors"
                       >
-                        {item.label}
+                        {t(item.label)}
                         <ChevronDown
                           className={`w-5 h-5 transition-transform ${
                             mobileExpanded === item.label ? "rotate-180" : ""
@@ -207,7 +208,7 @@ const Header = () => {
                                 to={child.href}
                                 className="block px-4 py-2.5 text-base text-muted-foreground hover:text-primary transition-colors"
                               >
-                                {child.label}
+                                {t(child.label)}
                               </Link>
                             ))}
                           </motion.div>
@@ -219,7 +220,7 @@ const Header = () => {
                       to={item.href}
                       className="block px-4 py-3 text-lg font-medium text-foreground hover:text-primary rounded-lg hover:bg-muted transition-colors"
                     >
-                      {item.label}
+                      {t(item.label)}
                     </Link>
                   )}
                 </div>
@@ -239,7 +240,6 @@ const Header = () => {
                   Front desk (call or WhatsApp): +256 741 008 049
                 </a>
                 <a href="https://wa.me/256704179650" target="_blank" rel="noopener noreferrer" className="block px-6 py-3 text-center text-sm text-foreground">WhatsApp assistant (24 hours): +256 704 179 650</a>
-                <a href="tel:+256772590967" className="block px-6 py-3 text-center text-sm text-foreground">Emergencies: +256 772 590 967</a>
               </div>
             </div>
           </motion.div>

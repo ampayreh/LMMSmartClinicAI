@@ -1,6 +1,8 @@
+import { LmmIcon } from "@/components/LmmIcon";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
-import { ArrowRight, MapPin, Users, Handshake, Target } from "lucide-react";
+import { ArrowRight, MapPin, Users, Handshake, Target } from "@/components/BrandIcons";
+
 import { useSEO } from "@/hooks/useSEO";
 
 const fadeUp = { hidden: { opacity: 0, y: 30 }, visible: { opacity: 1, y: 0 } };
@@ -46,16 +48,16 @@ const ImpactPage = () => {
         </div>
       </section>
 
-      <section className="py-16 bg-primary text-primary-foreground">
+      <section className="lmm-reversed py-16 bg-primary text-primary-foreground">
         <div className="container mx-auto px-6">
           <div className="grid sm:grid-cols-3 gap-8 text-center">
             {[
               { icon: Users, value: "9,700+", label: "People served over 3 years" },
-              { icon: Target, value: "8", label: "Core healthcare services" },
+              { icon: Target, value: "9", label: "Core healthcare services" },
               { icon: Handshake, value: "3", label: "Active partnerships" },
             ].map((s) => (
               <motion.div key={s.label} initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp}>
-                <s.icon className="w-8 h-8 mx-auto mb-3 text-white/80" />
+                <s.icon className="w-6 h-6 mx-auto mb-3 text-white/80" />
                 <div className="text-3xl font-heading font-bold text-white">{s.value}</div>
                 <div className="text-sm text-white/70 mt-1">{s.label}</div>
               </motion.div>

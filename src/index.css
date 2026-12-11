@@ -1,103 +1,137 @@
+@import "./styles/lmm-tokens.css";
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 @layer base {
-  :root {
-    --background: 33 60% 97%;
-    --foreground: 186 45% 12%;
-
-    --card: 0 0% 100%;
-    --card-foreground: 186 45% 12%;
-
-    --popover: 0 0% 100%;
-    --popover-foreground: 186 45% 12%;
-
-    --primary: 185 72% 19%;
-    --primary-foreground: 0 0% 100%;
-
-    --secondary: 349 73% 83%;
-    --secondary-foreground: 185 72% 19%;
-
-    --muted: 176 30% 93%;
-    --muted-foreground: 187 9% 37%;
-
-    --accent: 348 44% 50%;
-    --accent-foreground: 0 0% 100%;
-
-    --destructive: 0 72% 51%;
-    --destructive-foreground: 0 0% 100%;
-
-    --border: 176 20% 86%;
-    --input: 176 20% 86%;
-    --ring: 185 72% 19%;
-
-    --radius: 0.5rem;
-
-    --forest: 185 72% 19%;
-    --forest-light: 185 55% 28%;
-    --forest-dark: 186 75% 13%;
-    --gold: 349 73% 83%;
-    --earth: 348 44% 50%;
-    --cream: 33 60% 97%;
-    --charcoal: 186 45% 12%;
-
-    --mint: 176 30% 81%;
-    --blush: 349 73% 83%;
-    --rose: 348 44% 50%;
-    --slate: 187 9% 39%;
-
-    --sidebar-background: 0 0% 100%;
-    --sidebar-foreground: 186 45% 12%;
-    --sidebar-primary: 185 72% 19%;
-    --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 42 15% 93%;
-    --sidebar-accent-foreground: 200 18% 15%;
-    --sidebar-border: 42 12% 88%;
-    --sidebar-ring: 185 72% 19%;
-  }
+ :root {
+  --background: 33.33333 52.94118% 96.66667%;
+  --foreground: 185.07042 71.71717% 19.41176%;
+  --card: 0.00000 0.00000% 100.00000%;
+  --card-foreground: 185.07042 71.71717% 19.41176%;
+  --popover: 33.33333 52.94118% 96.66667%;
+  --popover-foreground: 185.07042 71.71717% 19.41176%;
+  --primary: 185.07042 71.71717% 19.41176%;
+  --primary-foreground: 0.00000 0.00000% 100.00000%;
+  --secondary: 33.33333 52.94118% 96.66667%;
+  --secondary-foreground: 185.07042 71.71717% 19.41176%;
+  --muted: 33.33333 52.94118% 96.66667%;
+  --muted-foreground: 186.66667 9.00000% 39.21569%;
+  --accent: 33.33333 52.94118% 96.66667%;
+  --accent-foreground: 185.07042 71.71717% 19.41176%;
+  --border: 186.66667 9.00000% 39.21569%;
+  --input: 186.66667 9.00000% 39.21569%;
+  --ring: 185.07042 71.71717% 19.41176%;
+  --destructive: 355.41985 67.17949% 38.23529%;
+  --destructive-foreground: 0.00000 0.00000% 100.00000%;
+  --forest: 185.07042 71.71717% 19.41176%;
+  --forest-light: 185.07042 71.71717% 19.41176%;
+  --forest-dark: 185.07042 71.71717% 19.41176%;
+  --gold: 347.78761 44.31373% 50.00000%;
+  --earth: 347.78761 44.31373% 50.00000%;
+  --cream: 33.33333 52.94118% 96.66667%;
+  --charcoal: 185.07042 71.71717% 19.41176%;
+  --mint: 175.86207 29.29293% 80.58824%;
+  --blush: 349.18033 70.11494% 82.94118%;
+  --rose: 347.78761 44.31373% 50.00000%;
+  --slate: 186.66667 9.00000% 39.21569%;
+  --radius: var(--lmm-radius-md);
+ }
+ * { @apply border-border; }
+ body { @apply antialiased; }
+ html { scroll-behavior: smooth; }
 }
 
-@layer base {
-  * {
-    @apply border-border;
-  }
-
-  body {
-    @apply bg-background text-foreground font-body antialiased;
-  }
-
-  html {
-    scroll-behavior: smooth;
-    overflow-x: hidden;
-  }
-
-  h1, h2, h3, h4, h5, h6 {
-    @apply font-heading;
-  }
+@supports (color: hsl(from white h s l)) {
+ :root, .lmm-site .lmm-reversed {
+  --background: from var(--lmm-surface) h s l;
+  --foreground: from var(--lmm-ink) h s l;
+  --card: from var(--lmm-white) h s l;
+  --card-foreground: from var(--lmm-ink) h s l;
+  --popover: from var(--lmm-surface) h s l;
+  --popover-foreground: from var(--lmm-ink) h s l;
+  --primary: from var(--lmm-brand-fill) h s l;
+  --primary-foreground: from var(--lmm-on-brand-fill) h s l;
+  --secondary: from var(--lmm-surface) h s l;
+  --secondary-foreground: from var(--lmm-ink) h s l;
+  --muted: from var(--lmm-surface) h s l;
+  --muted-foreground: from var(--lmm-ink-muted) h s l;
+  --accent: from var(--lmm-surface) h s l;
+  --accent-foreground: from var(--lmm-ink) h s l;
+  --border: from var(--lmm-slate-600) h s l;
+  --input: from var(--lmm-slate-600) h s l;
+  --ring: from var(--lmm-teal-700) h s l;
+  --destructive: from var(--lmm-error) h s l;
+  --destructive-foreground: from var(--lmm-white) h s l;
+  --forest: from var(--lmm-teal-700) h s l;
+  --forest-light: from var(--lmm-teal-700) h s l;
+  --forest-dark: from var(--lmm-teal-700) h s l;
+  --gold: from var(--lmm-accent) h s l;
+  --earth: from var(--lmm-accent) h s l;
+  --cream: from var(--lmm-cream-50) h s l;
+  --charcoal: from var(--lmm-ink) h s l;
+  --mint: from var(--lmm-mint-200) h s l;
+  --blush: from var(--lmm-blush-200) h s l;
+  --rose: from var(--lmm-rose-500) h s l;
+  --slate: from var(--lmm-slate-600) h s l;
+ }
 }
 
-/* Scrollbar hide */
-.scrollbar-hide {
-  -ms-overflow-style: none;
-  scrollbar-width: none;
+/* Website-only refinements: ChatWidget stays outside this scope. */
+.lmm-site { font-family: var(--lmm-font-sans); color: var(--lmm-ink); background: var(--lmm-surface); }
+.lmm-site .lmm-reversed { background-color: var(--lmm-surface); color: var(--lmm-ink); }
+.lmm-site h1 { font-size: var(--lmm-text-h1); line-height: 1.2; }
+.lmm-site h2 { font-size: var(--lmm-text-h2); line-height: 1.3; }
+.lmm-site h3 { font-size: var(--lmm-text-h3); line-height: 1.4; }
+.lmm-site :is(h1,h2,h3,h4,h5,h6) { font-weight: 500; font-family: var(--lmm-font-sans); }
+.lmm-site .font-bold, .lmm-site .font-semibold { font-weight: 500; }
+.lmm-site .text-lg, .lmm-site .text-xl { font-size: 20px; }
+.lmm-site .text-xs { font-size: 13px; }
+.lmm-site .text-2xl { font-size: 24px; }
+.lmm-site .text-3xl { font-size: 32px; }
+.lmm-site .lmm-descriptor { font-size: 14px; font-weight: 300; letter-spacing: .3em; text-transform: lowercase; color: var(--lmm-ink-muted); }
+.lmm-site .lmm-reversed :is(p,li), .lmm-site .lmm-reversed [class*="text-white/"] { color: var(--lmm-ink-muted); }
+.lmm-site .lmm-reversed :is(h1,h2,h3,h4,svg) { color: var(--lmm-ink); }
+.lmm-site a.text-primary:not([class*="bg-"]) { color: var(--lmm-accent); }
+.lmm-site [class*="bg-accent"], .lmm-site [class*="bg-secondary"] { background-color: var(--lmm-surface); color: var(--lmm-ink); }
+.lmm-site :is(button,input,textarea,select), .lmm-site a[class*="rounded-lg"] { border-radius: var(--lmm-radius-sm); }
+.lmm-site input, .lmm-site textarea, .lmm-site select { font: inherit; }
+.lmm-site [class*="rounded-xl"] { border-radius: var(--lmm-radius-md); }
+.lmm-site svg { flex-shrink: 0; }
+.lmm-site img { max-width: 100%; }
+.lmm-site a { overflow-wrap: anywhere; }
+.lmm-site a:focus-visible, .lmm-site button:focus-visible { outline: 2px solid var(--lmm-accent); outline-offset: 4px; }
+.lmm-site .kente-stripe { height: 4px; background: var(--lmm-teal-700); }
+.lmm-site footer { padding-bottom: 64px; }
+.lmm-site main > section { padding-top: 48px; padding-bottom: 48px; }
+.lmm-site .lmm-status-success { color: var(--lmm-success); }
+.lmm-site .lmm-status-warning { color: var(--lmm-warning); }
+.lmm-site .lmm-status-info { color: var(--lmm-ink); }
+.lmm-visit-bar { position: fixed; bottom: 0; left: 0; right: 0; z-index: 40; display: flex; gap: 8px; padding: 8px 88px 8px 8px; padding-bottom: max(8px,env(safe-area-inset-bottom)); background: var(--lmm-cream-50); border-top: 1px solid var(--lmm-slate-600); }
+.lmm-visit-bar a { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; flex: 1; border-radius: 6px; background: var(--lmm-teal-700); color: var(--lmm-white); font-size: 16px; }
+.lmm-language-switch { display: flex; align-items: center; }
+.lmm-language-switch button { min-width: 32px; min-height: 44px; font-size: 14px; }
+.lmm-language-switch button[aria-pressed="true"] { text-decoration: underline; text-underline-offset: 6px; color: var(--lmm-accent); }
+.lmm-draft-notice { padding: 8px 24px; font-size: 14px; border-bottom: 1px solid var(--lmm-slate-600); }
+/* Explicitly retain the assistant's previous inherited font, colours and link reset. */
+.lmm-chat-scope { font-family: Inter, sans-serif; font-size: 16px; font-weight: 400; color: hsl(186 45% 12%); }
+.lmm-chat-scope a { color: inherit; }
+.lmm-chat-scope :is(h1,h2,h3,h4,h5,h6) { font-family: "Plus Jakarta Sans",sans-serif; }
+@media (min-width: 768px) { .lmm-site h1 { font-size: var(--lmm-text-display); } }
+@media (max-width: 639px) {
+ .lmm-site :is(p,li,summary,label,input,textarea,select), .lmm-site main .text-sm { font-size: 16px; }
+ .lmm-site .lmm-descriptor { font-size: 14px; }
+ .lmm-site header .container { padding-left: 16px; padding-right: 16px; gap: 8px; }
+ .lmm-site header img { width: 166px; height: auto; }
+ .lmm-site header .gap-3 { gap: 4px; }
+ .lmm-site .lmm-reversed .text-sm { font-size: 16px; }
+ .lmm-site main .max-w-xl, .lmm-site main .max-w-2xl { min-width: 0; }
 }
-.scrollbar-hide::-webkit-scrollbar {
-  display: none;
-}
-
-/* Kente stripe (refined) */
-.kente-stripe {
-  height: 4px;
-  background: repeating-linear-gradient(
-    90deg,
-    hsl(185, 72%, 19%) 0px, hsl(185, 72%, 19%) 24px,
-    hsl(349, 73%, 83%) 24px, hsl(349, 73%, 83%) 48px,
-    hsl(348, 44%, 50%) 48px, hsl(348, 44%, 50%) 72px,
-    hsl(176, 30%, 81%) 72px, hsl(176, 30%, 81%) 96px
-  );
-}
-
+/* Avoid large reveal effects and animation costs on patient pages. */
+.lmm-site main [style*="opacity"] { opacity: 1 !important; transform: none !important; }
+.scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+.scrollbar-hide::-webkit-scrollbar { display: none; }
 /* Chat widget dark theme overrides */
 .chat-dark {
   --chat-bg: 240 20% 6%;

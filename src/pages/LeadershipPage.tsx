@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
-import { ArrowRight, Shield, Heart, Eye, Users } from "lucide-react";
+import { ArrowRight, Shield, Heart, Eye, Users } from "@/components/BrandIcons";
+
 import { useSEO } from "@/hooks/useSEO";
 import lydiaImage from "@/assets/team-lydia.jpeg";
 import joshuaImage from "@/assets/team-joshua.jpeg";
@@ -9,10 +10,10 @@ import jenniferImage from "@/assets/team-jennifer.jpeg";
 const fadeUp = { hidden: { opacity: 0, y: 30 }, visible: { opacity: 1, y: 0 } };
 
 const TEAM = [
-  { name: "Lydia Idah Tugumisirize", role: "Founder & Senior Midwife", bio: "Registered private nurse-midwife with decades of clinical experience. Founded LMM to bring dignified maternal and community care to Budo-Kimbejja.", image: lydiaImage },
-  { name: "Dr. Joshua Tugumisirize", role: "Medical Director", bio: "Leads clinical operations and quality assurance at the centre.", image: joshuaImage },
-  { name: "Jenipher Nakyejjusa", role: "Registered Midwife", bio: "Leads the maternal health programme, including antenatal care, deliveries, and family planning services.", image: jenniferImage },
-  { name: "Graeme Tobias Ampeire", role: "Director of Operations & Strategy", bio: "Oversees operational management, strategic planning, and institutional development.", image: null },
+  { name: "Sister Lydia", role: "Founder, Managing Director & Senior Midwife", bio: "Registered private nurse-midwife with decades of clinical experience. Founded LMM to bring dignified maternal and community care to Budo-Kimbejja.", image: lydiaImage },
+  { name: "Clinical team", role: "Medical Director", bio: "Leads clinical operations and quality assurance at the centre.", image: joshuaImage },
+  { name: "Midwifery team", role: "Registered Midwife", bio: "Leads the maternal health programme, including antenatal care, deliveries, and family planning services.", image: jenniferImage },
+  { name: "Operations team", role: "Director of Operations & Strategy", bio: "Oversees operational management, strategic planning, and institutional development.", image: null },
 ];
 
 const LeadershipPage = () => {
@@ -72,7 +73,7 @@ const LeadershipPage = () => {
               { icon: Users, title: "Feedback & Accountability", desc: "We welcome patient feedback and community input. Concerns can be raised directly at the clinic or via our contact channels." },
             ].map((v, i) => (
               <motion.div key={v.title} initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp} transition={{ delay: i * 0.08 }} className="bg-card border border-border rounded-xl p-6">
-                <v.icon className="w-8 h-8 text-primary mb-3" />
+                <v.icon className="w-6 h-6 text-primary mb-3" />
                 <h3 className="font-semibold text-foreground mb-2">{v.title}</h3>
                 <p className="text-sm text-muted-foreground leading-relaxed">{v.desc}</p>
               </motion.div>

@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
-import { ArrowRight, Heart, Shield, Users, Eye } from "lucide-react";
+import { ArrowRight, Heart, Shield, Users, Eye } from "@/components/BrandIcons";
+
 import { useSEO } from "@/hooks/useSEO";
 import clinicImage from "@/assets/clinic-exterior.webp.asset.json";
 
@@ -8,8 +9,8 @@ const fadeUp = { hidden: { opacity: 0, y: 30 }, visible: { opacity: 1, y: 0 } };
 
 const TIMELINE = [
   { year: "Early Roots", title: "Nakasozi Domiciliary Clinic", desc: "The foundations of community-based care were established through domiciliary nursing and midwifery practice, serving families directly in their homes." },
-  { year: "2012", title: "Lynda Michelle Medical Centre Founded", desc: "Named in memory of Lynda Michelle Muhumuza, the centre was established at Plot 1246, Budo-Kimbejja, Nsangi, Wakiso District, formalizing years of community healthcare service." },
-  { year: "Growth", title: "Expanding Services & Partnerships", desc: "The centre expanded to offer 8 core services, collaborating with the Ministry of Health and Joint Medical Stores." },
+  { year: "2012", title: "Lynda Michelle Medical Centre Founded", desc: "Named in memory of Lynda Michelle Muhumuza, the centre was established at Plot 1246, Budo-Kimbejja, Nsangi, Wakiso District, formalising years of community healthcare service." },
+  { year: "Growth", title: "Expanding Services & Partnerships", desc: "The centre expanded to offer 9 core services, collaborating with the Ministry of Health and Joint Medical Stores." },
   { year: "Present", title: "A Trusted Community Institution", desc: "Today, Lynda Michelle Medical Centre serves thousands of patients annually across maternal health, outpatient care, diagnostics, pharmacy, and community outreach." },
   { year: "Future", title: "Hospital Expansion Vision", desc: "Plans are underway for a phased expansion into a multi-service hospital facility, including expanded maternity capacity, diagnostics, inpatient care, and surgical capability." },
 ];
@@ -31,15 +32,15 @@ const AboutPage = () => {
         <div className="container mx-auto px-6">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <motion.div initial="hidden" animate="visible" variants={fadeUp}>
-              <span className="text-sm font-semibold text-primary uppercase tracking-wider">About Us</span>
+              <span className="lmm-descriptor">About Us</span>
               <h1 className="text-4xl md:text-5xl font-heading font-bold text-foreground mt-3 mb-6">
                 A Community Healthcare Institution, Built with Purpose
               </h1>
               <p className="text-lg text-muted-foreground leading-relaxed mb-4">
-                Lynda Michelle Medical Centre is a founder-led, woman-led healthcare enterprise serving Budo-Kimbejja, Nsangi Sub-County, and the wider Wakiso District. We provide compassionate, family-centered primary healthcare rooted in the real needs of our community.
+                Lynda Michelle Medical Centre is a founder-led, woman-led healthcare enterprise serving Budo-Kimbejja, Nsangi Sub-County, and the wider Wakiso District. We provide compassionate, family-centred primary healthcare rooted in the real needs of our community.
               </p>
               <p className="text-muted-foreground leading-relaxed">
-                Our institutional identity is anchored in maternal and reproductive health, but our services extend to outpatient care, diagnostics, pharmacy, immunization, and community health education.
+                Our institutional identity is anchored in maternal and reproductive health, but our services extend to outpatient care, diagnostics, pharmacy, immunisation, and community health education.
               </p>
             </motion.div>
             <motion.div initial="hidden" animate="visible" variants={fadeUp} transition={{ delay: 0.15 }}>
@@ -53,7 +54,7 @@ const AboutPage = () => {
       <section className="py-20 lg:py-24">
         <div className="container mx-auto px-6">
           <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp} className="text-center max-w-2xl mx-auto mb-14">
-            <span className="text-sm font-semibold text-primary uppercase tracking-wider">Our Journey</span>
+            <span className="lmm-descriptor">Our Journey</span>
             <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground mt-3">Institutional Timeline</h2>
           </motion.div>
 
@@ -81,7 +82,7 @@ const AboutPage = () => {
       <section className="py-20 lg:py-24 bg-muted/50">
         <div className="container mx-auto px-6">
           <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp} className="text-center max-w-2xl mx-auto mb-14">
-            <span className="text-sm font-semibold text-primary uppercase tracking-wider">What We Stand For</span>
+            <span className="lmm-descriptor">What We Stand For</span>
             <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground mt-3">Our Values</h2>
           </motion.div>
 

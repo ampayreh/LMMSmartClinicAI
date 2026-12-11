@@ -1,6 +1,8 @@
+import { LmmIcon } from "@/components/LmmIcon";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
-import { ArrowRight, CheckCircle } from "lucide-react";
+import { ArrowRight, CheckCircle } from "@/components/BrandIcons";
+
 import { useSEO } from "@/hooks/useSEO";
 import futureImage from "@/assets/future-hospital.png";
 
@@ -10,8 +12,8 @@ const PHASES = [
   {
     phase: "Phase 0: Current Platform",
     status: "Active",
-    desc: "The existing clinic at Plot 1246, Budo-Kimbejja serves as the operational foundation, delivering 8 core services, serving 9,700+ people, and demonstrating sustained community demand.",
-    items: ["Maternal & reproductive health services", "Outpatient consultations & pharmacy", "Laboratory & rapid diagnostics", "Community outreach & immunization", "Established partnership with JMS"],
+    desc: "The existing clinic at Plot 1246, Budo-Kimbejja serves as the operational foundation, delivering 9 core services, serving 9,700+ people, and demonstrating sustained community demand.",
+    items: ["Maternal & reproductive health services", "Outpatient consultations & pharmacy", "Laboratory & rapid diagnostics", "Community outreach & immunisation", "Established partnership with JMS"],
   },
   {
     phase: "Phase 1: Foundation & Systems",
@@ -22,7 +24,7 @@ const PHASES = [
   {
     phase: "Phase 2: Diagnostics & Service Deepening",
     status: "Planned",
-    desc: "Adding advanced diagnostic capability and expanding the range of services, including ultrasound, enhanced laboratory, and specialist consultation capacity.",
+    desc: "Adding advanced diagnostic capability and expanding the range of services, building on our ultrasound service with enhanced laboratory, and specialist consultation capacity.",
     items: ["Advanced diagnostic equipment", "Enhanced laboratory services", "Specialist consultation capacity", "Expanded pharmacy inventory"],
   },
   {
@@ -38,14 +40,14 @@ const FutureHospitalPage = () => {
 
   return (
     <>
-      <section className="relative bg-forest-dark overflow-hidden py-16 lg:py-24">
+      <section className="lmm-reversed relative bg-forest-dark overflow-hidden py-16 lg:py-24">
         <div className="absolute inset-0">
           <img src={futureImage} alt="Planned hospital expansion for Lynda Michelle Medical Centre" className="w-full h-full object-cover opacity-70" />
           <div className="absolute inset-0 bg-gradient-to-t from-forest-dark via-forest-dark/70 to-forest-dark/35" />
         </div>
         <div className="relative container mx-auto px-6">
           <motion.div initial="hidden" animate="visible" variants={fadeUp} className="max-w-2xl">
-            <span className="text-sm font-semibold text-white/70 uppercase tracking-wider">Our Vision</span>
+            <span className="lmm-descriptor">Our Vision</span>
             <h1 className="text-4xl md:text-5xl font-heading font-bold text-white mt-3 mb-6">
               Building the Future of Community Healthcare
             </h1>
@@ -59,7 +61,7 @@ const FutureHospitalPage = () => {
       <section className="py-20 lg:py-24">
         <div className="container mx-auto px-6">
           <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp} className="text-center max-w-2xl mx-auto mb-14">
-            <span className="text-sm font-semibold text-primary uppercase tracking-wider">Expansion Roadmap</span>
+            <span className="lmm-descriptor">Expansion Roadmap</span>
             <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground mt-3">Phased Growth Strategy</h2>
           </motion.div>
 
@@ -89,7 +91,7 @@ const FutureHospitalPage = () => {
         </div>
       </section>
 
-      <section className="py-16 bg-primary">
+      <section className="lmm-reversed py-16 bg-primary">
         <div className="container mx-auto px-6 text-center">
           <h2 className="text-2xl md:text-3xl font-heading font-bold text-white mb-4">Partner in This Vision</h2>
           <p className="text-white/80 mb-6 max-w-lg mx-auto">

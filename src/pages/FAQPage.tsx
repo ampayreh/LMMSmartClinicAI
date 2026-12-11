@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
-import { ChevronRight, ArrowRight } from "lucide-react";
+import { ChevronRight, ArrowRight } from "@/components/BrandIcons";
+
 import { useSEO } from "@/hooks/useSEO";
 
 const fadeUp = { hidden: { opacity: 0, y: 30 }, visible: { opacity: 1, y: 0 } };
@@ -13,19 +14,19 @@ const FAQS = [
     { q: "Do you accept walk-ins on Sundays?", a: "Yes. Walk-ins are welcome. Every day, 8:00 am to 10:00 pm." },
   ]},
   { cat: "Maternal & Family Planning", items: [
-    { q: "Is maternal care available for first-time mothers?", a: "Yes. We provide comprehensive antenatal care for first-time and experienced mothers, including health checks, counseling, nutrition guidance, and delivery preparation." },
-    { q: "What family planning methods are available?", a: "We offer a range of methods including oral contraceptives, injectables, implants, IUDs, and emergency contraception. All methods include free counseling to help you make an informed choice." },
-    { q: "Can I come in for postnatal checkups?", a: "Absolutely. We provide postnatal follow-up care for both mother and baby, including health assessments, breastfeeding support, and immunizations." },
+    { q: "Is maternal care available for first-time mothers?", a: "Yes. We provide comprehensive antenatal care for first-time and experienced mothers, including health checks, counselling, nutrition guidance, and delivery preparation." },
+    { q: "What family planning methods are available?", a: "We offer a range of methods including oral contraceptives, injectables, implants, IUDs, and emergency contraception. All methods include free counselling to help you make an informed choice." },
+    { q: "Can I come in for postnatal checkups?", a: "Absolutely. We provide postnatal follow-up care for both mother and baby, including health assessments, breastfeeding support, and immunisations." },
   ]},
   { cat: "Lab & Services", items: [
     { q: "What lab tests do you offer?", a: "We offer rapid tests for malaria, HIV, syphilis, pregnancy (HCG), H. Pylori, and blood sugar, among others. Results are typically available the same day." },
     { q: "Do you have a pharmacy?", a: "Yes. Our on-site pharmacy stocks essential medicines for common conditions. Your clinician will prescribe what you need and you can collect it on-site." },
-    { q: "Do you perform surgeries?", a: "We perform minor surgical procedures such as wound care, suturing, and abscess drainage. For major surgeries, we refer patients to partner facilities." },
+    { q: "Do you perform surgeries?", a: "Minor surgery is not one of our nine clinic services. Please contact our front desk for advice about where to seek surgical care." },
   ]},
   { cat: "Payments & Practical", items: [
     { q: "What payment methods do you accept?", a: "We accept cash, MTN Mobile Money and Airtel Money. Please confirm specific payment options at the front desk when you arrive." },
-    { q: "Do you offer outreach or home visits?", a: "Yes. We conduct community health education, immunization outreach, and home-based care visits for elderly, homebound, and post-delivery patients." },
-    { q: "Can I reach you on WhatsApp?", a: "Yes. You can For directions, contact our Front desk (call or WhatsApp): +256 741 008 049 for inquiries, directions, or to prepare for your visit." },
+    { q: "Do you offer outreach or home visits?", a: "Our community work includes health camps and health education every Tuesday for mothers bringing children for immunisation. Home-based care is not one of our clinic services." },
+    { q: "Can I reach you on WhatsApp?", a: "Yes. Contact our Front desk (call or WhatsApp): +256 741 008 049 for enquiries, directions or help preparing for your visit." },
   ]},
 ];
 
@@ -37,7 +38,7 @@ const FAQPage = () => {
       <section className="bg-muted/50 py-16 lg:py-20">
         <div className="container mx-auto px-6">
           <motion.div initial="hidden" animate="visible" variants={fadeUp} className="max-w-2xl">
-            <span className="text-sm font-semibold text-primary uppercase tracking-wider">FAQ</span>
+            <span className="lmm-descriptor">FAQ</span>
             <h1 className="text-4xl md:text-5xl font-heading font-bold text-foreground mt-3 mb-4">Frequently Asked Questions</h1>
             <p className="text-lg text-muted-foreground leading-relaxed">
               Everything you need to know about visiting Lynda Michelle Medical Centre. Can't find your answer? <Link to="/contact" className="text-primary font-medium underline">Contact us</Link>.

@@ -12,11 +12,11 @@ const PrivacyPage = () => {
           <h2 className="text-xl font-heading font-bold text-foreground">1. Information We Collect</h2>
           <p>When you visit Lynda Michelle Medical Centre or use our website, we may collect personal information including your name, contact details, and health-related information necessary for providing care. Through our website, we may collect information you provide via contact forms.</p>
           <h2 className="text-xl font-heading font-bold text-foreground">2. How We Use Your Information</h2>
-          <p>Your information is used to provide healthcare services, respond to inquiries, manage appointments, and improve our services. We do not sell or share your personal information with third parties for marketing purposes.</p>
+          <p>Your information is used to provide healthcare services, respond to enquiries, manage appointments, and improve our services. We do not sell or share your personal information with third parties for marketing purposes.</p>
           <h2 className="text-xl font-heading font-bold text-foreground">3. Patient Confidentiality</h2>
           <p>All patient health information is treated with strict confidentiality in accordance with medical ethics and applicable Ugandan law. HIV testing, family planning, and sexual and reproductive health services are delivered with particular attention to privacy.</p>
           <h2 className="text-xl font-heading font-bold text-foreground">4. Data Security</h2>
-          <p>We implement appropriate measures to protect your personal information from unauthorized access, alteration, or disclosure.</p>
+          <p>We implement appropriate measures to protect your personal information from unauthorised access, alteration, or disclosure.</p>
           <h2 className="text-xl font-heading font-bold text-foreground">5. Contact</h2>
           <p>For questions about this privacy policy, contact us at admin@lyndamichellemed.com or Front desk (call or WhatsApp): +256 741 008 049.</p>
         </div>

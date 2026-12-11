@@ -1,7 +1,9 @@
+import { LMM_SERVICES } from "@/lib/lmmServices";
 import { OPENING_HOURS, PAYMENT_METHODS } from "@/lib/clinicInfo";
 import footerLogo from "@/assets/lmm-footer-logo.svg.asset.json";
 import { Link } from "react-router-dom";
-import { MapPin, Phone, Mail, Clock } from "lucide-react";
+import { MapPin, Phone, Mail, Clock } from "@/components/BrandIcons";
+
 
 const QUICK_LINKS = [
   { label: "Home", href: "/" },
@@ -13,15 +15,10 @@ const QUICK_LINKS = [
   { label: "Contact", href: "/contact" },
 ];
 
-const SERVICE_LINKS = [
-  { label: "Maternal & Reproductive Health", href: "/services/maternal-health" },
-  { label: "Outpatient & Family Care", href: "/services/outpatient-care" },
-  { label: "Lab, Diagnostics & Pharmacy", href: "/services/lab-diagnostics" },
-  { label: "Community Outreach", href: "/services/community-outreach" },
-];
+const SERVICE_LINKS = LMM_SERVICES.map(s => ({ label: s.title, href: `/services/${s.slug}` }));
 
 const Footer = () => (
-  <footer className="bg-forest-dark text-white/90">
+  <footer className="lmm-reversed bg-forest-dark text-white/90">
     <div className="kente-stripe" />
 
     <div className="container mx-auto px-6 py-16">
@@ -37,7 +34,7 @@ const Footer = () => (
             className="h-10 w-auto max-w-full sm:h-11"
           />
           <p className="text-sm text-white/70 leading-relaxed">
-            Providing compassionate, family-centered healthcare to Budo-Kimbejja and the wider
+            Providing compassionate, family-centred healthcare to Budo-Kimbejja and the wider
             Nsangi community since 2012. Founder-led. Woman-led. Community-rooted.
           </p>
         </div>
@@ -83,7 +80,7 @@ const Footer = () => (
               <div className="space-y-2">
                 <a href="https://wa.me/256704179650" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors block">WhatsApp assistant (24 hours): +256 704 179 650</a>
                 <a href="tel:+256741008049" className="hover:text-white transition-colors block">Front desk (call or WhatsApp): +256 741 008 049</a>
-                <a href="tel:+256772590967" className="hover:text-white transition-colors block">Emergencies: +256 772 590 967</a>
+                <a href="https://wa.me/256741008049" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors block">Front desk WhatsApp</a>
               </div>
             </li>
             <li className="flex items-center gap-2.5 text-sm text-white/70">

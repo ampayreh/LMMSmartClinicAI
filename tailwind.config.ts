@@ -14,8 +14,8 @@ export default {
     },
     extend: {
       fontFamily: {
-        heading: ['"Plus Jakarta Sans"', 'sans-serif'],
-        body: ['"Inter"', 'sans-serif'],
+        heading: ['var(--lmm-font-sans)'],
+        body: ['var(--lmm-font-sans)'],
       },
       colors: {
         border: "hsl(var(--border))",
