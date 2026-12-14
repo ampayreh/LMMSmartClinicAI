@@ -141,7 +141,7 @@ const HomePage = () => {
               <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground mt-3 mb-4">
                 {t("Founded in Memory, Built with Purpose")}</h2>
               <p className="text-muted-foreground leading-relaxed mb-4">
-                {t("Lynda Michelle Medical Centre was founded by Sister Lydia, our founder, managing director and senior midwife and registered private nurse-midwife with decades of clinical and administrative experience.")}</p>
+                {t("Lynda Michelle Medical Centre was founded by Sister Lydia, our founder, managing director and senior midwife. She is a registered private nurse-midwife with decades of clinical and administrative experience.")}</p>
               <p className="text-muted-foreground leading-relaxed mb-4">
                 {t("Named in memory of Lynda Michelle Muhumuza, the centre carries forward a deeply personal mission: ensuring every mother, child, and family in Budo-Kimbejja has access to dignified, professional care.")}</p>
               <p className="text-muted-foreground leading-relaxed mb-6">

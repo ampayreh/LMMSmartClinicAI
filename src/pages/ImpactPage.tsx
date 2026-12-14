@@ -79,7 +79,7 @@ const ImpactPage = () => {
                   <h3 className="font-semibold text-foreground">{p.name}</h3>
                   <p className="text-sm text-muted-foreground mt-1">{p.desc}</p>
                 </div>
-                <span className={`text-xs font-medium px-3 py-1 rounded-full shrink-0 ${p.status === "Active" ? "bg-green-100 text-green-800" : "bg-amber-100 text-amber-800"}`}>{p.status}</span>
+                <span className="inline-flex items-center gap-2 lmm-status-success text-sm shrink-0"><LmmIcon name="success" size={20} />{p.status}</span>
               </motion.div>
             ))}
           </div>

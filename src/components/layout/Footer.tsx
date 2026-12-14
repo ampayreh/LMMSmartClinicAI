@@ -41,7 +41,7 @@ const Footer = () => (
 
         {/* Quick Links */}
         <div>
-          <h4 className="text-sm font-semibold text-white uppercase tracking-wider mb-4">Quick Links</h4>
+          <h4 className="lmm-descriptor mb-4">Quick Links</h4>
           <ul className="space-y-2.5">
             {QUICK_LINKS.map((l) => (
               <li key={l.href}>
@@ -55,7 +55,7 @@ const Footer = () => (
 
         {/* Services */}
         <div>
-          <h4 className="text-sm font-semibold text-white uppercase tracking-wider mb-4">Our Services</h4>
+          <h4 className="lmm-descriptor mb-4">Our Services</h4>
           <ul className="space-y-2.5">
             {SERVICE_LINKS.map((l) => (
               <li key={l.href}>
@@ -69,7 +69,7 @@ const Footer = () => (
 
         {/* Contact */}
         <div>
-          <h4 className="text-sm font-semibold text-white uppercase tracking-wider mb-4">Contact Us</h4>
+          <h4 className="lmm-descriptor mb-4">Contact Us</h4>
           <ul className="space-y-3">
             <li className="flex items-start gap-2.5 text-sm text-white/70">
               <MapPin className="w-4 h-4 mt-0.5 shrink-0 text-white/50" />

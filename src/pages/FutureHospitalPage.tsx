@@ -70,11 +70,7 @@ const FutureHospitalPage = () => {
               <motion.div key={i} initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp} transition={{ delay: i * 0.08 }} className="bg-card border border-border rounded-xl p-6 md:p-8">
                 <div className="flex flex-wrap items-start justify-between gap-3 mb-4">
                   <h3 className="text-xl font-heading font-bold text-foreground">{p.phase}</h3>
-                  <span className={`text-xs font-semibold px-3 py-1 rounded-full ${
-                    p.status === "Active" ? "bg-green-100 text-green-800" :
-                    p.status === "Planned" ? "bg-blue-100 text-blue-800" :
-                    "bg-amber-100 text-amber-800"
-                  }`}>{p.status}</span>
+                  <span className={`inline-flex items-center gap-2 text-sm ${p.status === "Active" ? "lmm-status-success" : "lmm-status-info"}`}><LmmIcon name={p.status === "Active" ? "success" : "info"} size={20} />{p.status}</span>
                 </div>
                 <p className="text-muted-foreground leading-relaxed mb-4">{p.desc}</p>
                 <ul className="grid sm:grid-cols-2 gap-2">

@@ -69,7 +69,7 @@ export const lugandaDraft: Record<string, string> = {
   // DRAFT FOR REVIEW: fluent Luganda speaker must approve this string.
   "Founder, Managing Director & Senior Midwife": "Omutandisi, omukulembeze n’omulisa omukulu",
   // DRAFT FOR REVIEW: fluent Luganda speaker must approve this string.
-  "Lynda Michelle Medical Centre was founded by Sister Lydia, our founder, managing director and senior midwife and registered private nurse-midwife with decades of clinical and administrative experience.": "Lynda Michelle Medical Centre yatandikibwa Sister Lydia, omutandisi, omukulembeze n’omulisa omukulu. Alina obumanyirivu bw’emyaka mingi mu bujjanjabi n’obukulembeze.",
+  "Lynda Michelle Medical Centre was founded by Sister Lydia, our founder, managing director and senior midwife. She is a registered private nurse-midwife with decades of clinical and administrative experience.": "Lynda Michelle Medical Centre yatandikibwa Sister Lydia, omutandisi, omukulembeze n’omulisa omukulu. Alina obumanyirivu bw’emyaka mingi mu bujjanjabi n’obukulembeze.",
   // DRAFT FOR REVIEW: fluent Luganda speaker must approve this string.
   "Named in memory of Lynda Michelle Muhumuza, the centre carries forward a deeply personal mission: ensuring every mother, child, and family in Budo-Kimbejja has access to dignified, professional care.": "Ekifo kyatuumibwa okujjukira Lynda Michelle Muhumuza. Ekigendererwa kyaffe kwe kuyamba bamaama, abaana n’amaka mu Budo-Kimbejja okufuna obujjanjabi obw’ekitiibwa.",
   // DRAFT FOR REVIEW: fluent Luganda speaker must approve this string.
