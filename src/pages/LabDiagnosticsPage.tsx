@@ -50,7 +50,7 @@ const LabDiagnosticsPage = () => {
             </ul>
           </motion.div>
 
-          <div className="bg-card border border-border rounded-xl p-6"><h2>Ultrasound scan</h2><p className="mt-4 text-muted-foreground">Ultrasound uses sound waves to create images inside your body. Please contact the front desk about availability and how to prepare.</p><Link to="/services/ultrasound" className="text-primary inline-flex mt-4">About ultrasound scans</Link></div>
+          <div className="bg-card border border-border rounded-xl p-6"><h2>Ultrasound scan</h2><p className="mt-4 text-muted-foreground">Ultrasound uses sound waves to create images inside your body. Please contact the front desk about availability and how to prepare.</p><Link to="/contact" className="text-primary inline-flex mt-4">Ask about ultrasound availability</Link></div>
           <div className="text-center mt-8">
             <Link to="/contact" className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-6 py-3 rounded-lg font-semibold hover:bg-forest-light transition-colors">
               Book a Visit <ArrowRight className="w-4 h-4" />

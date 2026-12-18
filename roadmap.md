@@ -11,3 +11,4 @@
 - [x] Sitemap and robots reference.
 - [x] Remove the placeholder date line from Privacy and Terms.
 - [x] Contact enquiries saved and owner notified; verify with a test entry.
+- [x] Give all nine service pages specific introductions and clear ultrasound next steps; verify every service route.
