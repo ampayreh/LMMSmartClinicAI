@@ -18,7 +18,7 @@ const FounderStoryPage = () => {
             <motion.div initial="hidden" animate="visible" variants={fadeUp}>
               <Link to="/about" className="text-sm text-primary font-medium hover:underline">← About Us</Link>
               <h1 className="text-4xl md:text-5xl font-heading font-bold text-foreground mt-4 mb-6">Founded in Memory, Built with Purpose</h1>
-              <p className="text-lg text-muted-foreground leading-relaxed">The deeply personal story behind a community healthcare institution.</p>
+              <p className="text-lg text-muted-foreground leading-relaxed">Sister Lydia, our founder, managing director and senior midwife, brings decades of nursing, midwifery and clinical leadership experience to Lynda Michelle Medical Centre. Established in 2012 in Budo-Kimbejja and named in memory of Lynda Michelle Muhumuza, LMM grew from her earlier work at Nakasozi Domiciliary Clinic into a centre serving families in Budo-Kimbejja and Nsangi.</p>
             </motion.div>
             <motion.div initial="hidden" animate="visible" variants={fadeUp} transition={{ delay: 0.15 }}>
               <img src={founderImage.url} width={1102} height={1115} loading="lazy" alt="Sister Lydia, Founder" className="w-full max-w-sm rounded-xl shadow-lg mx-auto" />

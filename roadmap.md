@@ -13,3 +13,4 @@
 - [x] Contact enquiries saved and owner notified; verify with a test entry.
 - [x] Give all nine service pages specific introductions and clear ultrasound next steps; verify every service route.
 - [x] Give every public route a relevant 1200×630 sharing image and verify the metadata and image responses.
+- [x] Expand the founder story opening with the founder's experience and the centre's origin; verify the page on desktop and mobile.
