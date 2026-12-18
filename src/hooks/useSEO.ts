@@ -1,7 +1,31 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
+import { LMM_SERVICES } from "@/lib/lmmServices";
 
 const SITE_URL = "https://lyndamichellemed.com";
+const STATIC_SHARE_ROUTES = [
+  "/",
+  "/services",
+  "/services/maternal-health",
+  "/services/outpatient-care",
+  "/services/lab-diagnostics",
+  "/services/community-outreach",
+  "/about",
+  "/about/founder-story",
+  "/about/leadership",
+  "/about/impact",
+  "/future",
+  "/careers",
+  "/faq",
+  "/contact",
+  "/privacy",
+  "/terms",
+  "/qr",
+];
+const PUBLIC_SHARE_ROUTES = new Set([
+  ...STATIC_SHARE_ROUTES,
+  ...LMM_SERVICES.map((service) => `/services/${service.slug}`),
+]);
 
 interface SEOProps {
   title: string;
@@ -19,10 +43,22 @@ function setMeta(attr: "name" | "property", key: string, content: string) {
   meta.setAttribute("content", content);
 }
 
+function normalizePathname(pathname: string) {
+  return pathname.length > 1 ? pathname.replace(/\/+$/, "") : "/";
+}
+
 /** The page's own address on the public site, without a trailing slash (except the home page). */
 export function pageUrl(pathname: string) {
-  const path = pathname.length > 1 ? pathname.replace(/\/+$/, "") : "/";
-  return `${SITE_URL}${path}`;
+  return `${SITE_URL}${normalizePathname(pathname)}`;
+}
+
+/** A 1200×630 capture of the page itself, with a dedicated fallback for unknown routes. */
+export function shareImageUrl(pathname: string) {
+  const path = normalizePathname(pathname);
+  const imagePath = PUBLIC_SHARE_ROUTES.has(path)
+    ? path === "/" ? "/home" : path
+    : "/not-found";
+  return `${SITE_URL}/share${imagePath}.jpg`;
 }
 
 export function useSEO({ title, description, canonical }: SEOProps) {
@@ -32,9 +68,16 @@ export function useSEO({ title, description, canonical }: SEOProps) {
     const fullTitle = title.includes("Lynda Michelle")
       ? title
       : `${title} | Lynda Michelle Medical Centre`;
+    const image = shareImageUrl(pathname);
     document.title = fullTitle;
     setMeta("property", "og:title", fullTitle);
     setMeta("name", "twitter:title", fullTitle);
+    setMeta("property", "og:image", image);
+    setMeta("property", "og:image:width", "1200");
+    setMeta("property", "og:image:height", "630");
+    setMeta("property", "og:image:alt", fullTitle);
+    setMeta("name", "twitter:image", image);
+    setMeta("name", "twitter:image:alt", fullTitle);
 
     if (description) {
       setMeta("name", "description", description);
