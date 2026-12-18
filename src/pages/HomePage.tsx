@@ -8,7 +8,7 @@ import { ArrowRight, Heart, Stethoscope, TestTube, Users, Shield, Clock, MapPin,
 import { useSEO } from "@/hooks/useSEO";
 import heroImage from "@/assets/hero-consultation.webp.asset.json";
 import clinicImage from "@/assets/clinic-exterior.webp.asset.json";
-import founderImage from "@/assets/team-lydia.jpeg";
+import founderImage from "@/assets/team-lydia.webp.asset.json";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },
@@ -131,7 +131,7 @@ const HomePage = () => {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp}>
               <div className="relative">
-                <img src={founderImage} loading="lazy" alt={t("Sister Lydia, Founder of Lynda Michelle Medical Centre")} className="w-full max-w-md rounded-xl shadow-lg" />
+                <img src={founderImage.url} width={1102} height={1115} loading="lazy" alt={t("Sister Lydia, Founder of Lynda Michelle Medical Centre")} className="w-full max-w-md rounded-xl shadow-lg" />
                 <div className="absolute -bottom-4 -right-4 bg-primary text-primary-foreground px-4 py-2 rounded-lg text-sm font-semibold shadow-md">
                   {t("Founder, Managing Director & Senior Midwife")}</div>
               </div>

@@ -40,7 +40,7 @@ const AboutPage = () => {
                 Lynda Michelle Medical Centre is a founder-led, woman-led healthcare enterprise serving Budo-Kimbejja, Nsangi Sub-County, and the wider Wakiso District. We provide compassionate, family-centred primary healthcare rooted in the real needs of our community.
               </p>
               <p className="text-muted-foreground leading-relaxed">
-                Our institutional identity is anchored in maternal and reproductive health, but our services extend to outpatient care, diagnostics, pharmacy, immunisation, and community health education.
+                We focus on maternal and reproductive health, alongside outpatient treatment, laboratory testing, ultrasound, pharmacy and immunisation. Our community work includes health camps and Tuesday health education.
               </p>
             </motion.div>
             <motion.div initial="hidden" animate="visible" variants={fadeUp} transition={{ delay: 0.15 }}>

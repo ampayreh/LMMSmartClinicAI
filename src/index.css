@@ -153,3 +153,11 @@
     scroll-behavior: auto;
   }
 }
+
+/* Keep white-button icons teal and reversed-section links legible. */
+.lmm-site .lmm-reversed a[class*="bg-white"] svg { color: var(--lmm-teal-700); }
+.lmm-site .lmm-reversed a:not([class*="bg-white"]):not([class*="bg-primary"]) { color: var(--lmm-blush-200); }
+.lmm-site [class*="text-foreground/"] { color: var(--lmm-ink); }
+.lmm-site .lmm-reversed [class*="text-foreground/"] { color: var(--lmm-ink); }
+.lmm-site header a { overflow-wrap: normal; }
+.lmm-qr svg { width: 100%; height: auto; }

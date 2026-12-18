@@ -10,13 +10,13 @@ const FAQS = [
   { cat: "Visiting Us", items: [
     { q: "Do I need an appointment?", a: "No. Walk-in consultations are welcome. Every day, 8:00 am to 10:00 pm. For planned visits or maternal care, you may contact our Front desk (call or WhatsApp): +256 741 008 049 to reduce wait times." },
     { q: "What should I bring to my first visit?", a: "Bring any previous medical records, a list of current medications, and a valid ID. For antenatal care, bring your ANC card if you have one." },
-    { q: "How do I get to the clinic?", a: "We are located at Plot 1246, Budo-Kimbejja, Nsangi Sub-County, Wakiso District. We are accessible from Buddo, Kyengera, and the surrounding Nsangi area. For directions, contact our Front desk (call or WhatsApp): +256 741 008 049 for directions." },
+    { q: "How do I get to the clinic?", a: "We are located at Plot 1246, Budo-Kimbejja, Nsangi Sub-County, Wakiso District. We are accessible from Buddo, Kyengera, and the surrounding Nsangi area. For directions, contact our Front desk (call or WhatsApp): +256 741 008 049 to help you find us." },
     { q: "Do you accept walk-ins on Sundays?", a: "Yes. Walk-ins are welcome. Every day, 8:00 am to 10:00 pm." },
   ]},
   { cat: "Maternal & Family Planning", items: [
     { q: "Is maternal care available for first-time mothers?", a: "Yes. We provide comprehensive antenatal care for first-time and experienced mothers, including health checks, counselling, nutrition guidance, and delivery preparation." },
     { q: "What family planning methods are available?", a: "We offer a range of methods including oral contraceptives, injectables, implants, IUDs, and emergency contraception. All methods include free counselling to help you make an informed choice." },
-    { q: "Can I come in for postnatal checkups?", a: "Absolutely. We provide postnatal follow-up care for both mother and baby, including health assessments, breastfeeding support, and immunisations." },
+    { q: "Can I come in for postnatal check-ups?", a: "Absolutely. We provide postnatal follow-up care for both mother and baby, including health assessments, breastfeeding support, and immunisations." },
   ]},
   { cat: "Lab & Services", items: [
     { q: "What lab tests do you offer?", a: "We offer rapid tests for malaria, HIV, syphilis, pregnancy (HCG), H. Pylori, and blood sugar, among others. Results are typically available the same day." },

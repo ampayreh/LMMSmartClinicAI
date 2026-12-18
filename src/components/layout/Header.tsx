@@ -175,7 +175,7 @@ const Header = () => {
                 to="/"
                 className="block px-4 py-3 text-lg font-medium text-foreground hover:text-primary rounded-lg hover:bg-muted transition-colors"
               >
-                Home
+                {t("Home")}
               </Link>
               {NAV_ITEMS.map((item) => (
                 <div key={t(item.label)}>
@@ -231,7 +231,7 @@ const Header = () => {
                   to="/contact"
                   className="block w-full text-center bg-primary text-primary-foreground px-6 py-3 rounded-lg text-base font-semibold hover:bg-forest-light transition-colors"
                 >
-                  Book a Visit
+                  {t("Book a Visit")}
                 </Link>
                 <a
                   href="tel:+256741008049"
@@ -240,6 +240,8 @@ const Header = () => {
                   Front desk (call or WhatsApp): +256 741 008 049
                 </a>
                 <a href="https://wa.me/256704179650" target="_blank" rel="noopener noreferrer" className="block px-6 py-3 text-center text-sm text-foreground">WhatsApp assistant (24 hours): +256 704 179 650</a>
+                <a href="https://wa.me/256741008049" className="block px-6 py-3 text-center">{t("Front desk WhatsApp")}</a>
+                <a href="mailto:admin@lyndamichellemed.com" className="block px-6 py-3 text-center">Email: admin@lyndamichellemed.com</a>
               </div>
             </div>
           </motion.div>

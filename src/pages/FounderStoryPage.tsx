@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { ArrowRight } from "@/components/BrandIcons";
 
 import { useSEO } from "@/hooks/useSEO";
-import founderImage from "@/assets/team-lydia.jpeg";
+import founderImage from "@/assets/team-lydia.webp.asset.json";
 
 const fadeUp = { hidden: { opacity: 0, y: 30 }, visible: { opacity: 1, y: 0 } };
 
@@ -21,7 +21,7 @@ const FounderStoryPage = () => {
               <p className="text-lg text-muted-foreground leading-relaxed">The deeply personal story behind a community healthcare institution.</p>
             </motion.div>
             <motion.div initial="hidden" animate="visible" variants={fadeUp} transition={{ delay: 0.15 }}>
-              <img src={founderImage} alt="Sister Lydia, Founder" className="w-full max-w-sm rounded-xl shadow-lg mx-auto" />
+              <img src={founderImage.url} width={1102} height={1115} loading="lazy" alt="Sister Lydia, Founder" className="w-full max-w-sm rounded-xl shadow-lg mx-auto" />
             </motion.div>
           </div>
         </div>

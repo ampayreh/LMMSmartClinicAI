@@ -3,17 +3,17 @@ import { motion } from "framer-motion";
 import { ArrowRight, Shield, Heart, Eye, Users } from "@/components/BrandIcons";
 
 import { useSEO } from "@/hooks/useSEO";
-import lydiaImage from "@/assets/team-lydia.jpeg";
-import joshuaImage from "@/assets/team-joshua.jpeg";
-import jenniferImage from "@/assets/team-jennifer.jpeg";
+import lydiaImage from "@/assets/team-lydia.webp.asset.json";
+import joshuaImage from "@/assets/team-joshua.webp.asset.json";
+import jenniferImage from "@/assets/team-jennifer.webp.asset.json";
 
 const fadeUp = { hidden: { opacity: 0, y: 30 }, visible: { opacity: 1, y: 0 } };
 
 const TEAM = [
-  { name: "Sister Lydia", role: "Founder, Managing Director & Senior Midwife", bio: "Registered private nurse-midwife with decades of clinical experience. Founded LMM to bring dignified maternal and community care to Budo-Kimbejja.", image: lydiaImage },
-  { name: "Clinical team", role: "Medical Director", bio: "Leads clinical operations and quality assurance at the centre.", image: joshuaImage },
-  { name: "Midwifery team", role: "Registered Midwife", bio: "Leads the maternal health programme, including antenatal care, deliveries, and family planning services.", image: jenniferImage },
-  { name: "Operations team", role: "Director of Operations & Strategy", bio: "Oversees operational management, strategic planning, and institutional development.", image: null },
+  { name: "Sister Lydia", role: "Founder, Managing Director & Senior Midwife", bio: "Registered private nurse-midwife with decades of clinical experience. Founded LMM to bring dignified maternal and community care to Budo-Kimbejja.", image: lydiaImage.url, width: 1102, height: 1115 },
+  { name: "Clinical team", role: "Medical Director", bio: "Leads clinical operations and quality assurance at the centre.", image: joshuaImage.url, width: 841, height: 1106 },
+  { name: "Midwifery team", role: "Registered Midwife", bio: "Leads the maternal health programme, including antenatal care, deliveries, and family planning services.", image: jenniferImage.url, width: 833, height: 1104 },
+  { name: "Operations team", role: "Director of Operations & Strategy", bio: "Oversees operational management, strategic planning, and institutional development.", image: null, width: 0, height: 0 },
 ];
 
 const LeadershipPage = () => {
@@ -42,7 +42,7 @@ const LeadershipPage = () => {
               <motion.div key={m.name} initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp} transition={{ delay: i * 0.08 }} className="bg-card border border-border rounded-xl overflow-hidden">
                 <div className="aspect-[4/5] bg-muted flex items-center justify-center">
                   {m.image ? (
-                    <img src={m.image} alt={m.name} loading="lazy" className="w-full h-full object-cover" />
+                    <img src={m.image} width={m.width} height={m.height} alt={m.name} loading="lazy" className="w-full h-full object-cover" />
                   ) : (
                     <span className="text-4xl font-heading font-bold text-muted-foreground/30">{m.name.split(" ").map(n => n[0]).join("")}</span>
                   )}

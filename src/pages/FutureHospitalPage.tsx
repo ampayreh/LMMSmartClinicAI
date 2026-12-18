@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import { ArrowRight, CheckCircle } from "@/components/BrandIcons";
 
 import { useSEO } from "@/hooks/useSEO";
-import futureImage from "@/assets/future-hospital.png";
+import futureImage from "@/assets/future-hospital.webp.asset.json";
 
 const fadeUp = { hidden: { opacity: 0, y: 30 }, visible: { opacity: 1, y: 0 } };
 
@@ -42,7 +42,7 @@ const FutureHospitalPage = () => {
     <>
       <section className="lmm-reversed relative bg-forest-dark overflow-hidden py-16 lg:py-24">
         <div className="absolute inset-0">
-          <img src={futureImage} alt="Planned hospital expansion for Lynda Michelle Medical Centre" className="w-full h-full object-cover opacity-70" />
+          <img src={futureImage.url} width={1600} height={873} alt="Planned hospital expansion for Lynda Michelle Medical Centre" className="w-full h-full object-cover opacity-70" />
           <div className="absolute inset-0 bg-gradient-to-t from-forest-dark via-forest-dark/70 to-forest-dark/35" />
         </div>
         <div className="relative container mx-auto px-6">
