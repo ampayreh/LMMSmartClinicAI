@@ -1,17 +1,17 @@
 # SEO review
 
-5 findings are failing.
+1 finding is failing.
 
 | Finding | Level | State |
-|---|---|---|
-| Privacy and terms pages contain unfinished placeholders | mid | failing |
-| Make the booking enquiry reach the clinic | low | failing |
-| Some pages share the homepage URL | low | failing |
-| Shared links use the homepage preview on every page | low | failing |
-| Add a sitemap | low | failing |
-| Clinic details are described in structured data | low | passing |
+| --- | --- | --- |
+| Service pages repeat generic care descriptions | mid | failing |
+| No additional search-content action supported | low | passing |
+| Page titles and descriptions are relevant | low | passing |
+| Shared-link previews describe the clinic | low | passing |
+| Clinic structured data is present and consistent | low | passing |
 | Home page is reachable | low | passing |
 | AI assistants can see your site as markdown | low | passing |
 | Search engines see your fully-rendered pages | low | passing |
 | Crawler rules look good | low | passing |
+| Sitemap looks good | low | passing |
 | Page basics are set | low | passing |
