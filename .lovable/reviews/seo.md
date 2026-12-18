@@ -4,14 +4,17 @@
 
 | Finding | Level | State |
 | --- | --- | --- |
-| Shared links use a homepage preview everywhere | low | failing |
-| Public pages explain their purpose | low | passing |
-| No clear additional search action is supported | low | passing |
-| Search metadata describes the clinic clearly | low | passing |
-| Clinic structured data is present and consistent | low | passing |
+| Some public pages need clearer descriptions | mid | failing |
+| No additional search-content action is supported | low | passing |
+| Page metadata is relevant and route-specific | low | passing |
+| Shared-link previews describe the pages | low | passing |
+| Clinic structured data matches the homepage | low | passing |
 | Home page is reachable | low | passing |
 | AI assistants can see your site as markdown | low | passing |
 | Search engines see your fully-rendered pages | low | passing |
 | Crawler rules look good | low | passing |
 | Sitemap looks good | low | passing |
 | Page basics are set | low | passing |
+| Site icon is set up for search | low | passing |
+| Home page search metadata is set | low | passing |
+| Social preview basics are set | low | passing |
