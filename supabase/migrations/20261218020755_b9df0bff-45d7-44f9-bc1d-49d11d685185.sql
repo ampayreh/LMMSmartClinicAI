@@ -1,0 +1,1 @@
+REVOKE ALL ON public.contact_enquiries FROM anon, authenticated;
