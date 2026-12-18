@@ -8,7 +8,6 @@ const TermsPage = () => {
       <div className="container mx-auto px-6 max-w-3xl">
         <h1 className="text-4xl font-heading font-bold text-foreground mb-8">Terms of Use</h1>
         <div className="prose prose-sm max-w-none text-muted-foreground space-y-6">
-          <p><strong>Last updated:</strong> [VERIFY BEFORE PUBLISHING]</p>
           <h2 className="text-xl font-heading font-bold text-foreground">1. About This Website</h2>
           <p>This website is operated by Lynda Michelle Medical Centre Ltd., located at Plot 1246, Budo-Kimbejja, Nsangi Sub-County, Wakiso District, Uganda. It is intended to provide general information about our healthcare services, team, and community programmes.</p>
           <h2 className="text-xl font-heading font-bold text-foreground">2. Not Medical Advice</h2>

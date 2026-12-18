@@ -5,3 +5,9 @@
 - [x] d. Edit copy and British spelling.
 - [x] e. Add remembered EN/LG website preference with reviewable drafts.
 - [x] Verify all routes at 360px, key desktop/tablet layouts and unchanged chat; report review items without publishing.
+
+# SEO fixes
+- [x] Page-specific address and sharing details on every page.
+- [x] Sitemap and robots reference.
+- [x] Remove the placeholder date line from Privacy and Terms.
+- [ ] Contact enquiries saved and owner notified; verify with a test entry.

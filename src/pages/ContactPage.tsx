@@ -6,6 +6,7 @@ import { MapPin, Phone, Mail, Clock, MessageCircle } from "@/components/BrandIco
 
 import { useSEO } from "@/hooks/useSEO";
 import { useToast } from "@/hooks/use-toast";
+import { supabase } from "@/integrations/supabase/client";
 
 const fadeUp = { hidden: { opacity: 0, y: 30 }, visible: { opacity: 1, y: 0 } };
 
@@ -21,16 +22,31 @@ const CONTACT_INFO = [
 const ContactPage = () => {
   const { t } = useSiteLanguage();
   const { toast } = useToast();
-  const [form, setForm] = useState({ name: "", phone: "", email: "", type: "visit", message: "" });
+  const [form, setForm] = useState({ name: "", phone: "", email: "", type: "visit", message: "", trap: "" });
+  const [sending, setSending] = useState(false);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (sending) return;
     if (!form.name.trim() || !form.phone.trim()) {
       toast({ title: "Required fields", description: "Please provide your name and phone number.", variant: "destructive" });
       return;
     }
-    toast({ title: "Thank you!", description: "Your enquiry has been received. We'll contact you within 24 hours." });
-    setForm({ name: "", phone: "", email: "", type: "visit", message: "" });
+    setSending(true);
+    const { data, error } = await supabase.functions.invoke("contact-enquiry", {
+      body: { ...form, name: form.name.trim(), phone: form.phone.trim(), email: form.email.trim(), message: form.message.trim() },
+    });
+    setSending(false);
+    if (error || !data?.ok) {
+      toast({
+        title: "Your enquiry was not sent",
+        description: `Please try again, or contact the front desk on ${CLINIC_CONTACTS.frontDesk.number} (call or WhatsApp).`,
+        variant: "destructive",
+      });
+      return;
+    }
+    toast({ title: "Thank you!", description: "Your enquiry has been received." });
+    setForm({ name: "", phone: "", email: "", type: "visit", message: "", trap: "" });
   };
 
   useSEO({ title: "Contact Us", description: "Get in touch with Lynda Michelle Medical Centre. Book a visit, inquire about services, or reach us via WhatsApp, phone, or email." });
@@ -111,8 +127,11 @@ const ContactPage = () => {
                     <label className="block text-sm font-medium text-foreground mb-1.5">{t("Message")}</label>
                     <textarea value={form.message} onChange={(e) => setForm({ ...form, message: e.target.value })} rows={4} maxLength={1000} className="w-full px-4 py-2.5 rounded-lg border border-border bg-background text-foreground text-sm focus:ring-2 focus:ring-primary/30 focus:border-primary outline-none transition resize-none" placeholder={t("Tell us more about your needs...")} />
                   </div>
-                  <button type="submit" className="w-full bg-primary text-primary-foreground py-3 rounded-lg font-semibold hover:bg-forest-light transition-colors">
-                    {t("Submit Enquiry")}</button>
+                  <div className="hidden" aria-hidden="true">
+                    <label>Leave this field empty<input tabIndex={-1} autoComplete="off" value={form.trap} onChange={(e) => setForm({ ...form, trap: e.target.value })} /></label>
+                  </div>
+                  <button type="submit" disabled={sending} className="w-full bg-primary text-primary-foreground py-3 rounded-lg font-semibold hover:bg-forest-light transition-colors disabled:opacity-60">
+                    {sending ? "Sending..." : t("Submit Enquiry")}</button>
                 </form>
               </div>
             </motion.div>

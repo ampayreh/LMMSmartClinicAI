@@ -8,7 +8,6 @@ const PrivacyPage = () => {
       <div className="container mx-auto px-6 max-w-3xl">
         <h1 className="text-4xl font-heading font-bold text-foreground mb-8">Privacy Policy</h1>
         <div className="prose prose-sm max-w-none text-muted-foreground space-y-6">
-          <p><strong>Last updated:</strong> [VERIFY BEFORE PUBLISHING]</p>
           <h2 className="text-xl font-heading font-bold text-foreground">1. Information We Collect</h2>
           <p>When you visit Lynda Michelle Medical Centre or use our website, we may collect personal information including your name, contact details, and health-related information necessary for providing care. Through our website, we may collect information you provide via contact forms.</p>
           <h2 className="text-xl font-heading font-bold text-foreground">2. How We Use Your Information</h2>
