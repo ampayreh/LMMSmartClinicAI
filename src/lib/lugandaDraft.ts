@@ -57,7 +57,7 @@ export const lugandaDraft: Record<string, string> = {
   // DRAFT FOR REVIEW: fluent Luganda speaker must approve this string.
   "Comprehensive Healthcare, Close to Home": "Obujjanjabi okumpi n’amaka go",
   // DRAFT FOR REVIEW: fluent Luganda speaker must approve this string.
-  "At the heart of our mission is the health of mothers and children. We provide comprehensive antenatal care, safe deliveries, family planning, postnatal support, and youth-friendly sexual and reproductive health services, all led by our experienced midwife.": "Ebyobulamu bya bamaama n’abaana bye bisinga okutufaako. Tulabirira abakyala ab’embuto, tuyamba mu kuzaala, mu kuteekateeka amaka n’okulabirira oluvannyuma lw’okuzaala. Omulisa waffe ow’obumanyirivu akulembera obuweereza buno.",
+  "At the heart of our mission is the health of mothers and children. We provide comprehensive antenatal care, safe deliveries, family planning, postnatal support, and youth-friendly sexual and reproductive health services, all led by our experienced midwife.": "Ebyobulamu bya bamaama n’abaana bye bisinga okutufaako. Tulabirira abakyala ab’embuto, tuyamba mu kuzaala, mu kuteekateeka amaka n’okulabirira oluvannyuma lw’okuzaala. Omuzalisa waffe ow’obumanyirivu akulembera obuweereza buno.",
   // DRAFT FOR REVIEW: fluent Luganda speaker must approve this string.
   "Learn more": "Manya ebisingawo",
   // DRAFT FOR REVIEW: fluent Luganda speaker must approve this string.
@@ -67,9 +67,9 @@ export const lugandaDraft: Record<string, string> = {
   // DRAFT FOR REVIEW: fluent Luganda speaker must approve this string.
   "Founded in Memory, Built with Purpose": "Twateekebwawo okujjukira, ne tukulira ku kigendererwa",
   // DRAFT FOR REVIEW: fluent Luganda speaker must approve this string.
-  "Founder, Managing Director & Senior Midwife": "Omutandisi, omukulembeze n’omulisa omukulu",
+  "Founder, Managing Director & Senior Midwife": "Omutandisi, omukulembeze n’omuzalisa omukulu",
   // DRAFT FOR REVIEW: fluent Luganda speaker must approve this string.
-  "Lynda Michelle Medical Centre was founded by Sister Lydia, our founder, managing director and senior midwife. She is a registered private nurse-midwife with decades of clinical and administrative experience.": "Lynda Michelle Medical Centre yatandikibwa Sister Lydia, omutandisi, omukulembeze n’omulisa omukulu. Alina obumanyirivu bw’emyaka mingi mu bujjanjabi n’obukulembeze.",
+  "Lynda Michelle Medical Centre was founded by Sister Lydia, our founder, managing director and senior midwife. She is a registered private nurse-midwife with decades of clinical and administrative experience.": "Lynda Michelle Medical Centre yatandikibwa Sister Lydia, omutandisi, omukulembeze n’omuzalisa omukulu. Alina obumanyirivu bw’emyaka mingi mu bujjanjabi n’obukulembeze.",
   // DRAFT FOR REVIEW: fluent Luganda speaker must approve this string.
   "Named in memory of Lynda Michelle Muhumuza, the centre carries forward a deeply personal mission: ensuring every mother, child, and family in Budo-Kimbejja has access to dignified, professional care.": "Ekifo kyatuumibwa okujjukira Lynda Michelle Muhumuza. Ekigendererwa kyaffe kwe kuyamba bamaama, abaana n’amaka mu Budo-Kimbejja okufuna obujjanjabi obw’ekitiibwa.",
   // DRAFT FOR REVIEW: fluent Luganda speaker must approve this string.
@@ -149,7 +149,7 @@ export const lugandaDraft: Record<string, string> = {
   // DRAFT FOR REVIEW: fluent Luganda speaker must approve this string.
   "Is maternal care available for first-time mothers?": "Mulabirira bamaama abazaala omulundi ogusooka?",
   // DRAFT FOR REVIEW: fluent Luganda speaker must approve this string.
-  "Absolutely. We provide comprehensive antenatal care, safe delivery services, and postnatal follow-up. Our experienced midwife will guide you through every step.": "Yee. Tulabirira abakyala ab’embuto, tuyamba mu kuzaala n’okulabirira oluvannyuma lw’okuzaala. Omulisa waffe ow’obumanyirivu akuyamba ku buli mutendera.",
+  "Absolutely. We provide comprehensive antenatal care, safe delivery services, and postnatal follow-up. Our experienced midwife will guide you through every step.": "Yee. Tulabirira abakyala ab’embuto, tuyamba mu kuzaala n’okulabirira oluvannyuma lw’okuzaala. Omuzalisa waffe ow’obumanyirivu akuyamba ku buli mutendera.",
   // DRAFT FOR REVIEW: fluent Luganda speaker must approve this string.
   "How do I reach the clinic?": "Ntuuka ntya ku LMM?",
   // DRAFT FOR REVIEW: fluent Luganda speaker must approve this string.
@@ -187,7 +187,7 @@ export const lugandaDraft: Record<string, string> = {
   // DRAFT FOR REVIEW: fluent Luganda speaker must approve this string.
   "On-site testing for malaria, HIV, syphilis, pregnancy, blood sugar and H. pylori. Results are usually available the same day.": "Tukebera omusujja gw’ensiri, HIV, kabotongo, olubuto, ssukaali mu musaayi ne H. pylori. Ebivudde mu kukebera bitera okufunibwa ku lunaku olwo.",
   // DRAFT FOR REVIEW: fluent Luganda speaker must approve this string.
-  "Support during birth from an experienced registered midwife, with care for you and your newborn.": "Omulisa omuwandiise ow’obumanyirivu akuyamba mu kuzaala n’okulabirira ggwe n’omwana wo.",
+  "Support during birth from an experienced registered midwife, with care for you and your newborn.": "Omuzalisa omuwandiise ow’obumanyirivu akuyamba mu kuzaala n’okulabirira ggwe n’omwana wo.",
   // DRAFT FOR REVIEW: fluent Luganda speaker must approve this string.
   "Care during pregnancy, including regular check-ups, nutrition advice and preparation for birth.": "Okulabirirwa mu lubuto, okukeberwa buli kiseera, amagezi ku mmere n’okwetegekera okuzaala.",
   // DRAFT FOR REVIEW: fluent Luganda speaker must approve this string.
@@ -293,9 +293,9 @@ export const lugandaDraft: Record<string, string> = {
   // DRAFT FOR REVIEW: fluent Luganda speaker must approve this string.
   "Urinalysis (a urine test)": "Okukebera omusulo",
   // DRAFT FOR REVIEW: fluent Luganda speaker must approve this string.
-  "An experienced registered midwife supports you during labour and birth, with essential newborn care and immediate postnatal monitoring. Referral arrangements are in place if complications arise.": "Omulisa omuwandiise ow’obumanyirivu akuyamba ng’olumwa ne mu kuzaala, alabirira omwana omuwere era akulondoola amangu ddala ng’omaze okuzaala. Bwe wabaawo obuzibu, waliwo enteekateeka ez’okukusindika mu ddwaliro eddala.",
+  "An experienced registered midwife supports you during labour and birth, with essential newborn care and immediate postnatal monitoring. Referral arrangements are in place if complications arise.": "Omuzalisa omuwandiise ow’obumanyirivu akuyamba ng’olumwa ne mu kuzaala, alabirira omwana omuwere era akulondoola amangu ddala ng’omaze okuzaala. Bwe wabaawo obuzibu, waliwo enteekateeka ez’okukusindika mu ddwaliro eddala.",
   // DRAFT FOR REVIEW: fluent Luganda speaker must approve this string.
-  "Skilled birth attendance by a registered midwife": "Okuyambibwa mu kuzaala omulisa omuwandiise",
+  "Skilled birth attendance by a registered midwife": "Okuyambibwa mu kuzaala omuzalisa omuwandiise",
   // DRAFT FOR REVIEW: fluent Luganda speaker must approve this string.
   "Clean, equipped delivery environment": "Ekifo ky’okuzaaliramu ekiyonjo era ekirina ebikozesebwa",
   // DRAFT FOR REVIEW: fluent Luganda speaker must approve this string.
@@ -455,11 +455,11 @@ export const lugandaDraft: Record<string, string> = {
   // DRAFT FOR REVIEW: fluent Luganda speaker must approve this string.
   "Explore": "Laba ebisingawo",
   // DRAFT FOR REVIEW: fluent Luganda speaker must approve this string.
-  "Sister Lydia, our founder, managing director and senior midwife, brings decades of nursing, midwifery and clinical leadership experience to Lynda Michelle Medical Centre. Established in 2012 in Budo-Kimbejja and named in memory of Lynda Michelle Muhumuza, LMM grew from her earlier work at Nakasozi Domiciliary Clinic into a centre serving families in Budo-Kimbejja and Nsangi.": "Sister Lydia, omutandisi, omukulembeze n’omulisa omukulu, aleeta mu Lynda Michelle Medical Centre obumanyirivu bw’emyaka mingi mu bunansi, mu kuzaalisa ne mu kukulembera obujjanjabi. LMM yatandikibwa mu 2012 mu Budo-Kimbejja era yatuumibwa okujjukira Lynda Michelle Muhumuza. Yava mu mulimu gwe ogw’edda ku Nakasozi Domiciliary Clinic n’ekula okufuuka ekifo ekiweereza amaka mu Budo-Kimbejja ne Nsangi.",
+  "Sister Lydia, our founder, managing director and senior midwife, brings decades of nursing, midwifery and clinical leadership experience to Lynda Michelle Medical Centre. Established in 2012 in Budo-Kimbejja and named in memory of Lynda Michelle Muhumuza, LMM grew from her earlier work at Nakasozi Domiciliary Clinic into a centre serving families in Budo-Kimbejja and Nsangi.": "Sister Lydia, omutandisi, omukulembeze n’omuzalisa omukulu, aleeta mu Lynda Michelle Medical Centre obumanyirivu bw’emyaka mingi mu bunansi, mu kuzaalisa ne mu kukulembera obujjanjabi. LMM yatandikibwa mu 2012 mu Budo-Kimbejja era yatuumibwa okujjukira Lynda Michelle Muhumuza. Yava mu mulimu gwe ogw’edda ku Nakasozi Domiciliary Clinic n’ekula okufuuka ekifo ekiweereza amaka mu Budo-Kimbejja ne Nsangi.",
   // DRAFT FOR REVIEW: fluent Luganda speaker must approve this string.
   "Sister Lydia, Founder": "Sister Lydia, omutandisi",
   // DRAFT FOR REVIEW: fluent Luganda speaker must approve this string.
-  "Sister Lydia is our founder, managing director and senior midwife. She is a registered private nurse-midwife with decades of clinical and administrative experience. Her career has been defined by a commitment to maternal and community health, particularly for underserved families in peri-urban Uganda.": "Sister Lydia ye mutandisi, omukulembeze n’omulisa omukulu. Nansi era mulisa omuwandiise alina obumanyirivu bw’emyaka mingi mu bujjanjabi ne mu kuddukanya emirimu. Obulamu bwe obw’omulimu abuwaddeyo eri ebyobulamu bya bamaama n’eby’ekitundu, naddala eri amaka agatafuna buweereza bumala mu bitundu ebiriraanye ebibuga mu Uganda.",
+  "Sister Lydia is our founder, managing director and senior midwife. She is a registered private nurse-midwife with decades of clinical and administrative experience. Her career has been defined by a commitment to maternal and community health, particularly for underserved families in peri-urban Uganda.": "Sister Lydia ye mutandisi, omukulembeze n’omuzalisa omukulu. Nansi era omuzalisa omuwandiise alina obumanyirivu bw’emyaka mingi mu bujjanjabi ne mu kuddukanya emirimu. Obulamu bwe obw’omulimu abuwaddeyo eri ebyobulamu bya bamaama n’eby’ekitundu, naddala eri amaka agatafuna buweereza bumala mu bitundu ebiriraanye ebibuga mu Uganda.",
   // DRAFT FOR REVIEW: fluent Luganda speaker must approve this string.
   "Before establishing Lynda Michelle Medical Centre, Sister Lydia's care roots included Nakasozi Domiciliary Clinic, where she provided home-based nursing and midwifery services directly to families in their homes. This practice continues to shape the institution's community-oriented approach.": "Nga tannatandika Lynda Michelle Medical Centre, Sister Lydia yakolera ku Nakasozi Domiciliary Clinic, gye yaweerezanga amaka mu maka gaago ng’abawa obuweereza bw’obunansi n’okuzaalisa. Enkola eno ekyalungamya engeri ekifo gye kiweerezaamu ekitundu.",
   // DRAFT FOR REVIEW: fluent Luganda speaker must approve this string.
