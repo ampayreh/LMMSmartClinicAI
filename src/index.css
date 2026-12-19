@@ -97,6 +97,7 @@
 .lmm-site [class*="bg-accent"], .lmm-site [class*="bg-secondary"] { background-color: var(--lmm-surface); color: var(--lmm-ink); }
 .lmm-site :is(button,input,textarea,select), .lmm-site a[class*="rounded-lg"] { border-radius: var(--lmm-radius-sm); }
 .lmm-site input, .lmm-site textarea, .lmm-site select { font: inherit; }
+.lmm-site ::placeholder { color: var(--lmm-ink-muted); opacity: 1; }
 .lmm-site [class*="rounded-xl"] { border-radius: var(--lmm-radius-md); }
 .lmm-site svg { flex-shrink: 0; }
 .lmm-site img { max-width: 100%; }
@@ -120,13 +121,26 @@
 .lmm-chat-scope :is(h1,h2,h3,h4,h5,h6) { font-family: "Plus Jakarta Sans",sans-serif; }
 @media (min-width: 768px) { .lmm-site h1 { font-size: var(--lmm-text-display); } }
 @media (max-width: 639px) {
- .lmm-site :is(p,li,summary,label,input,textarea,select), .lmm-site main .text-sm { font-size: 16px; }
- .lmm-site .lmm-descriptor { font-size: 14px; }
  .lmm-site header .container { padding-left: 16px; padding-right: 16px; gap: 8px; }
  .lmm-site header img { width: 166px; height: auto; }
  .lmm-site header .gap-3 { gap: 4px; }
- .lmm-site .lmm-reversed .text-sm { font-size: 16px; }
  .lmm-site main .max-w-xl, .lmm-site main .max-w-2xl { min-width: 0; }
+}
+/* Phone and tablet (below the desktop navigation): readable body text and 44px touch targets. */
+@media (max-width: 1279px) {
+ .lmm-site :is(p,li,summary,label,input,textarea,select), .lmm-site .text-sm, .lmm-site .text-xs, .lmm-site .lmm-draft-notice, .lmm-site .lmm-language-switch button { font-size: 16px; }
+ .lmm-site .lmm-descriptor { font-size: 14px; }
+ .lmm-site :is(.text-sm,.text-xs):not([class*="leading-"]) { line-height: 1.5; }
+ .lmm-site :is(button,summary,select,input,textarea) { min-height: 44px; }
+ .lmm-site header button { min-width: 44px; }
+ .lmm-site header .container > a, .lmm-site header summary { min-height: 44px; }
+ .lmm-site header details a { display: flex; align-items: center; min-height: 44px; }
+ .lmm-site :is(main,footer) a[class*="flex"] { min-height: 44px; }
+ .lmm-site :is(main,footer) a:not([class*="block"]):not([class*="flex"]) { display: inline-flex; align-items: center; min-height: 44px; }
+ .lmm-site footer a[class*="block"] { display: flex; align-items: center; min-height: 44px; }
+ .lmm-site main p a:not([class*="flex"]) { display: inline; min-height: 0; }
+ .lmm-site footer ul > li + li { margin-top: 0; }
+ .lmm-site footer li a + a { margin-top: 0; }
 }
 /* Avoid large reveal effects and animation costs on patient pages. */
 .lmm-site main [style*="opacity"] { opacity: 1 !important; transform: none !important; }

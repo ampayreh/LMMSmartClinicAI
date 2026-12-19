@@ -46,7 +46,7 @@ const HomePage = () => {
       {/* Hero */}
       <section className="lmm-reversed relative bg-forest-dark overflow-hidden">
         <div className="absolute inset-0">
-          <img src={heroImage.url} width={1600} height={818} alt="Healthcare consultation at Lynda Michelle Medical Centre" className="w-full h-full object-cover opacity-70" />
+          <img src={heroImage.url} width={1600} height={818} alt={t("Healthcare consultation at Lynda Michelle Medical Centre")} className="w-full h-full object-cover opacity-70" />
           <div className="absolute inset-0 bg-gradient-to-r from-forest-dark via-forest-dark/85 to-forest-dark/35" />
         </div>
         <div className="relative container mx-auto px-6 py-24 md:py-32 lg:py-40">
@@ -74,7 +74,7 @@ const HomePage = () => {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
             {STATS.map((s) => (
               <motion.div key={t(s.label)} initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp} className="text-center">
-                <div className="text-2xl md:text-3xl font-heading font-bold text-primary">{s.value}</div>
+                <div className="text-2xl md:text-3xl font-heading font-bold text-primary">{t(s.value)}</div>
                 <div className="text-sm text-muted-foreground mt-1">{t(s.label)}</div>
               </motion.div>
             ))}
@@ -177,7 +177,7 @@ const HomePage = () => {
               </Link>
             </motion.div>
             <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp} transition={{ delay: 0.15 }}>
-              <img src={clinicImage.url} width={1600} height={873} loading="lazy" alt="Lynda Michelle Medical Centre facility in Budo-Kimbejja" className="w-full rounded-xl shadow-lg" />
+              <img src={clinicImage.url} width={1600} height={873} loading="lazy" alt={t("Lynda Michelle Medical Centre facility in Budo-Kimbejja")} className="w-full rounded-xl shadow-lg" />
             </motion.div>
           </div>
         </div>
@@ -221,7 +221,7 @@ const HomePage = () => {
           <div className="flex flex-wrap items-center justify-center gap-8 md:gap-12">
             <span className="text-sm text-muted-foreground font-medium">{t("Trusted Partners:")}</span>
             {PARTNERS.map((p) => (
-              <span key={p} className="text-sm font-medium text-foreground/60 hover:text-foreground transition-colors">{p}</span>
+              <span key={p} className="text-sm font-medium text-foreground/60 hover:text-foreground transition-colors">{t(p)}</span>
             ))}
           </div>
         </div>

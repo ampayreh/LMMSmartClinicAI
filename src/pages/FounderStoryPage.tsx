@@ -32,7 +32,7 @@ const FounderStoryPage = () => {
       <section className="py-20 lg:py-24">
         <div className="container mx-auto px-6 max-w-3xl space-y-8">
           <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp} className="prose prose-lg max-w-none">
-            <h2 className="text-2xl font-heading font-bold text-foreground">Sister Lydia</h2>
+            <h2 className="text-2xl font-heading font-bold text-foreground">{t("Sister Lydia")}</h2>
             <p className="text-muted-foreground leading-relaxed">{t("Sister Lydia is our founder, managing director and senior midwife. She is a registered private nurse-midwife with decades of clinical and administrative experience. Her career has been defined by a commitment to maternal and community health, particularly for underserved families in peri-urban Uganda.")}</p>
             <p className="text-muted-foreground leading-relaxed">{t("Before establishing Lynda Michelle Medical Centre, Sister Lydia's care roots included Nakasozi Domiciliary Clinic, where she provided home-based nursing and midwifery services directly to families in their homes. This practice continues to shape the institution's community-oriented approach.")}</p>
 

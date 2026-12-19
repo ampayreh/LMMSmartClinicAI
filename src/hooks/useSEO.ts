@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 import { LMM_SERVICES } from "@/lib/lmmServices";
+import { useSiteLanguage } from "@/lib/siteLanguage";
 
 const SITE_URL = "https://lyndamichellemed.com";
 const STATIC_SHARE_ROUTES = [
@@ -59,8 +60,11 @@ export function shareImageUrl(pathname: string) {
   return `${SITE_URL}/share${imagePath}.jpg`;
 }
 
-export function useSEO({ title, description, canonical }: SEOProps) {
+export function useSEO({ title: englishTitle, description: englishDescription, canonical }: SEOProps) {
   const { pathname } = useLocation();
+  const { t } = useSiteLanguage();
+  const title = t(englishTitle);
+  const description = englishDescription ? t(englishDescription) : undefined;
 
   useEffect(() => {
     const fullTitle = title.includes("Lynda Michelle")

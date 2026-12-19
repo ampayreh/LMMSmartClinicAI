@@ -1,7 +1,9 @@
+import { useSiteLanguage } from "@/lib/siteLanguage";
 import { QRCodeSVG } from "qrcode.react";
 import { useSEO } from "@/hooks/useSEO";
 
 const QRCodePage = () => {
+  const { t } = useSiteLanguage();
   useSEO({
     title: "Smart Clinic AI QR Code",
     description: "Scan the Lynda Michelle Medical Centre QR code to open the Smart Clinic AI website.",
@@ -22,7 +24,7 @@ const QRCodePage = () => {
         />
       </div>
       <p className="mt-6 text-xs text-muted-foreground">lyndamichellemed.lovable.app</p>
-      <p className="mt-2 text-xs text-muted-foreground">Right-click the QR code → "Save image as..." to download</p>
+      <p className="mt-2 text-xs text-muted-foreground">{t("Right-click the QR code → \"Save image as...\" to download")}</p>
     </div>
   );
 };

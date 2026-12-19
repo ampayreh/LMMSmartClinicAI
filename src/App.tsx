@@ -6,6 +6,7 @@ import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import { lazy, Suspense } from "react";
 import Layout from "@/components/layout/Layout";
 import { RETIRED_ROUTES } from "@/lib/retiredRoutes";
+import { SiteLanguageProvider } from "@/lib/siteLanguage";
 
 const HomePage = lazy(() => import("./pages/HomePage"));
 const ServiceDetailPage = lazy(() => import("./pages/ServiceDetailPage"));
@@ -60,7 +61,7 @@ const App = () => (
             <Route element={<Layout><ContactPage /></Layout>} path="/contact" />
             <Route element={<Layout><PrivacyPage /></Layout>} path="/privacy" />
             <Route element={<Layout><TermsPage /></Layout>} path="/terms" />
-            <Route element={<QRCodePage />} path="/qr" />
+            <Route element={<SiteLanguageProvider><QRCodePage /></SiteLanguageProvider>} path="/qr" />
             <Route path="*" element={<Layout><NotFound /></Layout>} />
           </Routes>
         </Suspense>

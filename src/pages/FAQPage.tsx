@@ -1,3 +1,4 @@
+import { useSiteLanguage } from "@/lib/siteLanguage";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { ChevronRight, ArrowRight } from "@/components/BrandIcons";
@@ -31,6 +32,7 @@ const FAQS = [
 ];
 
 const FAQPage = () => {
+  const { t } = useSiteLanguage();
   useSEO({ title: "Frequently Asked Questions", description: "Find answers to common questions about visiting Lynda Michelle Medical Centre: appointments, maternal care, lab tests, payments, and more." });
 
   return (
@@ -38,10 +40,9 @@ const FAQPage = () => {
       <section className="bg-muted/50 py-16 lg:py-20">
         <div className="container mx-auto px-6">
           <motion.div initial="hidden" animate="visible" variants={fadeUp} className="max-w-2xl">
-            <span className="lmm-descriptor">FAQ</span>
-            <h1 className="text-4xl md:text-5xl font-heading font-bold text-foreground mt-3 mb-4">Frequently Asked Questions</h1>
-            <p className="text-lg text-muted-foreground leading-relaxed">
-              Everything you need to know about visiting Lynda Michelle Medical Centre. Can't find your answer? <Link to="/contact" className="text-primary font-medium underline">Contact us</Link>.
+            <span className="lmm-descriptor">{t("FAQ")}</span>
+            <h1 className="text-4xl md:text-5xl font-heading font-bold text-foreground mt-3 mb-4">{t("Frequently Asked Questions")}</h1>
+            <p className="text-lg text-muted-foreground leading-relaxed">{t("Everything you need to know about visiting Lynda Michelle Medical Centre. Can't find your answer?")}{" "}<Link to="/contact" className="text-primary font-medium underline">{t("Contact us")}</Link>.
             </p>
           </motion.div>
         </div>
@@ -51,15 +52,15 @@ const FAQPage = () => {
         <div className="container mx-auto px-6 max-w-3xl">
           {FAQS.map((section, si) => (
             <motion.div key={section.cat} initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp} transition={{ delay: si * 0.05 }} className="mb-10">
-              <h2 className="text-xl font-heading font-bold text-foreground mb-4">{section.cat}</h2>
+              <h2 className="text-xl font-heading font-bold text-foreground mb-4">{t(section.cat)}</h2>
               <div className="space-y-3">
                 {section.items.map((faq, i) => (
                   <details key={i} className="group bg-card border border-border rounded-lg">
                     <summary className="flex items-center justify-between cursor-pointer px-5 py-4 text-foreground font-medium text-sm">
-                      {faq.q}
+                      {t(faq.q)}
                       <ChevronRight className="w-4 h-4 text-muted-foreground group-open:rotate-90 transition-transform shrink-0 ml-2" />
                     </summary>
-                    <div className="px-5 pb-4 text-sm text-muted-foreground leading-relaxed">{faq.a}</div>
+                    <div className="px-5 pb-4 text-sm text-muted-foreground leading-relaxed">{t(faq.a)}</div>
                   </details>
                 ))}
               </div>
@@ -67,9 +68,8 @@ const FAQPage = () => {
           ))}
 
           <div className="text-center pt-6">
-            <p className="text-muted-foreground mb-4">Still have questions?</p>
-            <Link to="/contact" className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-6 py-3 rounded-lg font-semibold hover:bg-forest-light transition-colors">
-              Contact us <ArrowRight className="w-4 h-4" />
+            <p className="text-muted-foreground mb-4">{t("Still have questions?")}</p>
+            <Link to="/contact" className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-6 py-3 rounded-lg font-semibold hover:bg-forest-light transition-colors">{t("Contact us")}{" "}<ArrowRight className="w-4 h-4" />
             </Link>
           </div>
         </div>

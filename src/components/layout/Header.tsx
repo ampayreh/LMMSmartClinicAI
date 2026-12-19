@@ -72,7 +72,7 @@ const Header = () => {
         }`}
       >
         <div className="container mx-auto px-6 flex items-center justify-between h-16 lg:h-[72px]">
-          <Link to="/" aria-label="Lynda Michelle Medical Centre home" className="flex items-center shrink-0">
+          <Link to="/" aria-label={t("Lynda Michelle Medical Centre home")} className="flex items-center shrink-0">
             <img
               src={headerLogo.url}
               width={791}
@@ -130,26 +130,24 @@ const Header = () => {
           </nav>
 
           <div className="flex items-center gap-3 shrink-0">
-            <div className="lmm-language-switch" role="group" aria-label="Website language"><button onClick={() => setLanguage("en")} aria-pressed={language === "en"} lang="en">EN</button><span aria-hidden="true">/</span><button onClick={() => setLanguage("lg")} aria-pressed={language === "lg"} lang="lg">LG</button></div>
+            <div className="lmm-language-switch" role="group" aria-label={t("Website language")}><button onClick={() => setLanguage("en")} aria-pressed={language === "en"} lang="en">EN</button><span aria-hidden="true">/</span><button onClick={() => setLanguage("lg")} aria-pressed={language === "lg"} lang="lg">LG</button></div>
             <details className="hidden md:block relative text-sm">
-              <summary className="cursor-pointer flex items-center gap-1.5 text-muted-foreground hover:text-primary"><Phone className="w-3.5 h-3.5" /> Contact <ChevronDown className="w-3.5 h-3.5" /></summary>
+              <summary className="cursor-pointer flex items-center gap-1.5 text-muted-foreground hover:text-primary"><Phone className="w-3.5 h-3.5" />{" "}{t("Contact")}{" "}<ChevronDown className="w-3.5 h-3.5" /></summary>
               <div className="absolute right-0 top-full mt-3 w-72 bg-popover text-popover-foreground border border-border rounded-lg shadow-lg p-4 space-y-3">
-                <a href="https://wa.me/256704179650" target="_blank" rel="noopener noreferrer" className="block">WhatsApp assistant (24 hours): +256 704 179 650</a>
-                <a href="tel:+256741008049" className="block">Front desk (call or WhatsApp): +256 741 008 049</a>
-                <a href="https://wa.me/256741008049" className="block">Front desk WhatsApp</a>
-                <a href="mailto:admin@lyndamichellemed.com" className="block">Email: admin@lyndamichellemed.com</a>
+                <a href="https://wa.me/256704179650" target="_blank" rel="noopener noreferrer" className="block">{t("WhatsApp assistant (24 hours)")}: +256 704 179 650</a>
+                <a href="tel:+256741008049" className="block">{t("Front desk (call or WhatsApp)")}: +256 741 008 049</a>
+                <a href="https://wa.me/256741008049" className="block">{t("Front desk WhatsApp")}</a>
+                <a href="mailto:admin@lyndamichellemed.com" className="block">{t("Email")}: admin@lyndamichellemed.com</a>
               </div>
             </details>
             <Link
               to="/contact"
               className="hidden xl:inline-flex bg-primary text-primary-foreground px-5 py-2.5 rounded-lg text-sm font-semibold hover:bg-forest-light transition-colors"
-            >
-              Book a Visit
-            </Link>
+            >{t("Book a Visit")}</Link>
             <button
               onClick={() => setMobileOpen((p) => !p)}
               className="xl:hidden flex items-center justify-center w-10 h-10 rounded-lg hover:bg-muted transition-colors"
-              aria-label="Toggle menu"
+              aria-label={t("Toggle menu")}
               aria-expanded={mobileOpen}
             >
               {mobileOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -168,9 +166,10 @@ const Header = () => {
             exit={{ opacity: 0 }}
             transition={{ duration: 0.2 }}
             className="fixed inset-0 z-[55] bg-background pt-16 pb-24 overflow-y-auto"
+            onClick={(e) => { if ((e.target as HTMLElement).closest("a")?.getAttribute("href") === location.pathname) setMobileOpen(false); }}
           >
             <div className="container mx-auto px-6 py-8 space-y-2">
-              <button className="flex items-center gap-2 ml-auto p-2" onClick={() => setMobileOpen(false)} aria-label="Close menu"><X className="w-6 h-6" />{t("Close menu")}</button>
+              <button className="flex items-center gap-2 ml-auto p-2" onClick={() => setMobileOpen(false)} aria-label={t("Close menu")}><X className="w-6 h-6" />{t("Close menu")}</button>
               <Link
                 to="/"
                 className="block px-4 py-3 text-lg font-medium text-foreground hover:text-primary rounded-lg hover:bg-muted transition-colors"
@@ -237,11 +236,11 @@ const Header = () => {
                   href="tel:+256741008049"
                   className="block w-full text-center border border-border px-6 py-3 rounded-lg text-base font-medium text-foreground hover:bg-muted transition-colors"
                 >
-                  Front desk (call or WhatsApp): +256 741 008 049
+                  {t("Front desk (call or WhatsApp)")}: +256 741 008 049
                 </a>
-                <a href="https://wa.me/256704179650" target="_blank" rel="noopener noreferrer" className="block px-6 py-3 text-center text-sm text-foreground">WhatsApp assistant (24 hours): +256 704 179 650</a>
+                <a href="https://wa.me/256704179650" target="_blank" rel="noopener noreferrer" className="block px-6 py-3 text-center text-sm text-foreground">{t("WhatsApp assistant (24 hours)")}: +256 704 179 650</a>
                 <a href="https://wa.me/256741008049" className="block px-6 py-3 text-center">{t("Front desk WhatsApp")}</a>
-                <a href="mailto:admin@lyndamichellemed.com" className="block px-6 py-3 text-center">Email: admin@lyndamichellemed.com</a>
+                <a href="mailto:admin@lyndamichellemed.com" className="block px-6 py-3 text-center">{t("Email")}: admin@lyndamichellemed.com</a>
               </div>
             </div>
           </motion.div>

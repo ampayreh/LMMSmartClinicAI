@@ -1,3 +1,4 @@
+import { useSiteLanguage } from "@/lib/siteLanguage";
 import { LMM_SERVICES } from "@/lib/lmmServices";
 import { OPENING_HOURS, PAYMENT_METHODS } from "@/lib/clinicInfo";
 import footerLogo from "@/assets/lmm-footer-logo.svg.asset.json";
@@ -17,7 +18,9 @@ const QUICK_LINKS = [
 
 const SERVICE_LINKS = LMM_SERVICES.map(s => ({ label: s.title, href: `/services/${s.slug}` }));
 
-const Footer = () => (
+const Footer = () => {
+  const { t } = useSiteLanguage();
+  return (
   <footer className="lmm-reversed bg-forest-dark text-white/90">
     <div className="kente-stripe" />
 
@@ -33,20 +36,17 @@ const Footer = () => (
             loading="lazy"
             className="h-10 w-auto max-w-full sm:h-11"
           />
-          <p className="text-sm text-white/70 leading-relaxed">
-            Providing compassionate, family-centred healthcare to Budo-Kimbejja and the wider
-            Nsangi community since 2012. Founder-led. Woman-led. Community-rooted.
-          </p>
+          <p className="text-sm text-white/70 leading-relaxed">{t("Providing compassionate, family-centred healthcare to Budo-Kimbejja and the wider Nsangi community since 2012. Founder-led. Woman-led. Community-rooted.")}</p>
         </div>
 
         {/* Quick Links */}
         <div>
-          <h4 className="lmm-descriptor mb-4">Quick Links</h4>
+          <h4 className="lmm-descriptor mb-4">{t("Quick Links")}</h4>
           <ul className="space-y-2.5">
             {QUICK_LINKS.map((l) => (
               <li key={l.href}>
                 <Link to={l.href} className="text-sm text-white/70 hover:text-white transition-colors">
-                  {l.label}
+                  {t(l.label)}
                 </Link>
               </li>
             ))}
@@ -55,12 +55,12 @@ const Footer = () => (
 
         {/* Services */}
         <div>
-          <h4 className="lmm-descriptor mb-4">Our Services</h4>
+          <h4 className="lmm-descriptor mb-4">{t("Our Services")}</h4>
           <ul className="space-y-2.5">
             {SERVICE_LINKS.map((l) => (
               <li key={l.href}>
                 <Link to={l.href} className="text-sm text-white/70 hover:text-white transition-colors">
-                  {l.label}
+                  {t(l.label)}
                 </Link>
               </li>
             ))}
@@ -69,18 +69,18 @@ const Footer = () => (
 
         {/* Contact */}
         <div>
-          <h4 className="lmm-descriptor mb-4">Contact Us</h4>
+          <h4 className="lmm-descriptor mb-4">{t("Contact Us")}</h4>
           <ul className="space-y-3">
             <li className="flex items-start gap-2.5 text-sm text-white/70">
               <MapPin className="w-4 h-4 mt-0.5 shrink-0 text-white/50" />
-              <span>Plot 1246, Budo-Kimbejja, Nsangi, Wakiso District, Uganda</span>
+              <span>{t("Plot 1246, Budo-Kimbejja, Nsangi, Wakiso District, Uganda")}</span>
             </li>
             <li className="flex items-center gap-2.5 text-sm text-white/70">
               <Phone className="w-4 h-4 shrink-0 text-white/50" />
               <div className="space-y-2">
-                <a href="https://wa.me/256704179650" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors block">WhatsApp assistant (24 hours): +256 704 179 650</a>
-                <a href="tel:+256741008049" className="hover:text-white transition-colors block">Front desk (call or WhatsApp): +256 741 008 049</a>
-                <a href="https://wa.me/256741008049" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors block">Front desk WhatsApp</a>
+                <a href="https://wa.me/256704179650" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors block">{t("WhatsApp assistant (24 hours)")}: +256 704 179 650</a>
+                <a href="tel:+256741008049" className="hover:text-white transition-colors block">{t("Front desk (call or WhatsApp)")}: +256 741 008 049</a>
+                <a href="https://wa.me/256741008049" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors block">{t("Front desk WhatsApp")}</a>
               </div>
             </li>
             <li className="flex items-center gap-2.5 text-sm text-white/70">
@@ -90,8 +90,8 @@ const Footer = () => (
             <li className="flex items-center gap-2.5 text-sm text-white/70">
               <Clock className="w-4 h-4 shrink-0 text-white/50" />
               <div>
-                <span className="block">{OPENING_HOURS}</span>
-                <span className="block mt-2">Payments: {PAYMENT_METHODS[0]}, {PAYMENT_METHODS[1]} and {PAYMENT_METHODS[2]}</span>
+                <span className="block">{t(OPENING_HOURS)}</span>
+                <span className="block mt-2">{t("Payment methods")}: {t(`${PAYMENT_METHODS[0]}, ${PAYMENT_METHODS[1]} and ${PAYMENT_METHODS[2]}`)}</span>
               </div>
             </li>
           </ul>
@@ -102,15 +102,15 @@ const Footer = () => (
     <div className="border-t border-white/10">
       <div className="container mx-auto px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
         <p className="text-xs text-white/50">
-          © {new Date().getFullYear()} Lynda Michelle Medical Centre Ltd. All rights reserved.
-        </p>
+          © {new Date().getFullYear()}{" "}{t("Lynda Michelle Medical Centre Ltd. All rights reserved.")}</p>
         <div className="flex items-center gap-4 text-xs text-white/50">
-          <Link to="/privacy" className="hover:text-white/70 transition-colors">Privacy Policy</Link>
-          <Link to="/terms" className="hover:text-white/70 transition-colors">Terms of Use</Link>
+          <Link to="/privacy" className="hover:text-white/70 transition-colors">{t("Privacy Policy")}</Link>
+          <Link to="/terms" className="hover:text-white/70 transition-colors">{t("Terms of Use")}</Link>
         </div>
       </div>
     </div>
   </footer>
 );
+};
 
 export default Footer;

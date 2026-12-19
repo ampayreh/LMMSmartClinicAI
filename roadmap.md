@@ -20,3 +20,7 @@
 - [x] 2. Keep postnatal wording; add "After the birth" to Antenatal care in English and Luganda draft.
 - [x] 3. Remember the EN / LG choice on the device and open the site in it.
 - [x] 4. Luganda drafts for About, founder story and the nine service pages.
+
+# Luganda coverage and phone/tablet layout
+- [x] Luganda drafts for every route, shared header, footer, bar, page titles and messages.
+- [x] Layout checks at 360, 390, 768 and 1024 in EN and LG; fix text size, tap targets and menu.

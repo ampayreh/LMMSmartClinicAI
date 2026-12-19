@@ -29,7 +29,7 @@ const ContactPage = () => {
     e.preventDefault();
     if (sending) return;
     if (!form.name.trim() || !form.phone.trim()) {
-      toast({ title: "Required fields", description: "Please provide your name and phone number.", variant: "destructive" });
+      toast({ title: t("Required fields"), description: t("Please provide your name and phone number."), variant: "destructive" });
       return;
     }
     setSending(true);
@@ -39,13 +39,13 @@ const ContactPage = () => {
     setSending(false);
     if (error || !data?.ok) {
       toast({
-        title: "Your enquiry was not sent",
-        description: `Please try again, or contact the front desk on ${CLINIC_CONTACTS.frontDesk.number} (call or WhatsApp).`,
+        title: t("Your enquiry was not sent"),
+        description: t(`Please try again, or contact the front desk on ${CLINIC_CONTACTS.frontDesk.number} (call or WhatsApp).`),
         variant: "destructive",
       });
       return;
     }
-    toast({ title: "Thank you!", description: "Your enquiry has been received." });
+    toast({ title: t("Thank you!"), description: t("Your enquiry has been received.") });
     setForm({ name: "", phone: "", email: "", type: "visit", message: "", trap: "" });
   };
 
@@ -77,7 +77,7 @@ const ContactPage = () => {
                   <div>
                     <p className="text-sm font-semibold text-foreground">{t(c.label)}</p>
                     {c.href ? <a href={c.href} className="text-sm text-muted-foreground hover:text-primary">{t(c.value)}</a> : <p className="text-sm text-muted-foreground">{t(c.value)}</p>}
-                    {c.extra && <p className="text-sm text-muted-foreground">{c.extra}</p>}
+                    {c.extra && <p className="text-sm text-muted-foreground">{t(c.extra)}</p>}
                   </div>
                 </motion.div>
               ))}
@@ -87,7 +87,7 @@ const ContactPage = () => {
 
               <div className="rounded-xl overflow-hidden border border-border mt-6">
                 <iframe
-                  title="Lynda Michelle Medical Centre Location"
+                  title={t("Lynda Michelle Medical Centre Location")}
                   src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.7!2d32.489!3d0.268!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sBudo-Kimbejja%2C+Nsangi!5e0!3m2!1sen!2sug!4v1"
                   width="100%" height="250" style={{ border: 0 }} allowFullScreen loading="lazy" referrerPolicy="no-referrer-when-downgrade"
                 />
@@ -106,12 +106,12 @@ const ContactPage = () => {
                     </div>
                     <div>
                       <label className="block text-sm font-medium text-foreground mb-1.5">{t("Phone Number *")}</label>
-                      <input value={form.phone} onChange={(e) => setForm({ ...form, phone: e.target.value })} maxLength={20} className="w-full px-4 py-2.5 rounded-lg border border-border bg-background text-foreground text-sm focus:ring-2 focus:ring-primary/30 focus:border-primary outline-none transition" placeholder="+256..." required />
+                      <input value={form.phone} onChange={(e) => setForm({ ...form, phone: e.target.value })} maxLength={20} className="w-full px-4 py-2.5 rounded-lg border border-border bg-background text-foreground text-sm focus:ring-2 focus:ring-primary/30 focus:border-primary outline-none transition" placeholder={t("+256...")} required />
                     </div>
                   </div>
                   <div>
                     <label className="block text-sm font-medium text-foreground mb-1.5">{t("Email (optional)")}</label>
-                    <input type="email" value={form.email} onChange={(e) => setForm({ ...form, email: e.target.value })} maxLength={255} className="w-full px-4 py-2.5 rounded-lg border border-border bg-background text-foreground text-sm focus:ring-2 focus:ring-primary/30 focus:border-primary outline-none transition" placeholder="you@example.com" />
+                    <input type="email" value={form.email} onChange={(e) => setForm({ ...form, email: e.target.value })} maxLength={255} className="w-full px-4 py-2.5 rounded-lg border border-border bg-background text-foreground text-sm focus:ring-2 focus:ring-primary/30 focus:border-primary outline-none transition" placeholder={t("you@example.com")} />
                   </div>
                   <div>
                     <label className="block text-sm font-medium text-foreground mb-1.5">{t("Enquiry Type")}</label>
@@ -128,10 +128,10 @@ const ContactPage = () => {
                     <textarea value={form.message} onChange={(e) => setForm({ ...form, message: e.target.value })} rows={4} maxLength={1000} className="w-full px-4 py-2.5 rounded-lg border border-border bg-background text-foreground text-sm focus:ring-2 focus:ring-primary/30 focus:border-primary outline-none transition resize-none" placeholder={t("Tell us more about your needs...")} />
                   </div>
                   <div className="hidden" aria-hidden="true">
-                    <label>Leave this field empty<input tabIndex={-1} autoComplete="off" value={form.trap} onChange={(e) => setForm({ ...form, trap: e.target.value })} /></label>
+                    <label>{t("Leave this field empty")}<input tabIndex={-1} autoComplete="off" value={form.trap} onChange={(e) => setForm({ ...form, trap: e.target.value })} /></label>
                   </div>
                   <button type="submit" disabled={sending} className="w-full bg-primary text-primary-foreground py-3 rounded-lg font-semibold hover:bg-forest-light transition-colors disabled:opacity-60">
-                    {sending ? "Sending..." : t("Submit Enquiry")}</button>
+                    {sending ? t("Sending...") : t("Submit Enquiry")}</button>
                 </form>
               </div>
             </motion.div>

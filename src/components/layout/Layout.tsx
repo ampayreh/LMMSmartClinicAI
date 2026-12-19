@@ -4,9 +4,6 @@ import Header from "./Header";
 import Footer from "./Footer";
 import { SiteLanguageProvider, useSiteLanguage } from "@/lib/siteLanguage";
 import VisitBar from "@/components/VisitBar";
-import { LMM_SERVICES } from "@/lib/lmmServices";
-
-const LUGANDA_DRAFT_ROUTES = new Set(["/", "/services", "/contact", "/about", "/about/founder-story", ...LMM_SERVICES.map(s => `/services/${s.slug}`)]);
 import ChatWidget from "@/components/ChatWidget";
 
 const ScrollToTop = () => {
@@ -18,16 +15,14 @@ const ScrollToTop = () => {
 };
 
 const SiteContent = ({ children }: { children: React.ReactNode }) => {
-  const { language } = useSiteLanguage();
-  const { pathname } = useLocation();
-  const translated = LUGANDA_DRAFT_ROUTES.has(pathname.length > 1 ? pathname.replace(/\/+$/, "") : "/");
+  const { language, t } = useSiteLanguage();
   return (
   <>
     <ScrollToTop />
     <div className="lmm-site">
     <Header />
-    {language === "lg" && <div role="status" className="lmm-draft-notice">{translated ? "Luganda draft: awaiting fluent-speaker review. Choose EN for the original English text." : "This page is in English. Luganda drafts are available on Home, Services and each service page, About, Founder Story and Contact."}</div>}
-    <main className="min-h-screen" lang={language === "lg" && translated ? "lg" : "en"}>{children}</main>
+    {language === "lg" && <div role="status" className="lmm-draft-notice">{t("Luganda draft: awaiting fluent-speaker review. Choose EN for the original English text.")}</div>}
+    <main className="min-h-screen" lang={language}>{children}</main>
     <Footer />
     <VisitBar />
     </div>
