@@ -6,9 +6,7 @@ const SITE_URL = "https://lyndamichellemed.com";
 const STATIC_SHARE_ROUTES = [
   "/",
   "/services",
-  "/services/maternal-health",
   "/services/outpatient-care",
-  "/services/lab-diagnostics",
   "/services/community-outreach",
   "/about",
   "/about/founder-story",

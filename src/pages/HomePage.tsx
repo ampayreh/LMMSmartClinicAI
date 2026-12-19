@@ -172,7 +172,7 @@ const HomePage = () => {
                   </li>
                 ))}
               </ul>
-              <Link to="/services/maternal-health" className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-5 py-2.5 rounded-lg font-semibold hover:bg-forest-light transition-colors">
+              <Link to="/services" className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-5 py-2.5 rounded-lg font-semibold hover:bg-forest-light transition-colors">
                 {t("Maternal health services")}<ArrowRight className="w-4 h-4" />
               </Link>
             </motion.div>

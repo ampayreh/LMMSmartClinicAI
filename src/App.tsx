@@ -2,16 +2,15 @@ import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import { lazy, Suspense } from "react";
 import Layout from "@/components/layout/Layout";
+import { RETIRED_ROUTES } from "@/lib/retiredRoutes";
 
 const HomePage = lazy(() => import("./pages/HomePage"));
 const ServiceDetailPage = lazy(() => import("./pages/ServiceDetailPage"));
 const ServicesPage = lazy(() => import("./pages/ServicesPage"));
-const MaternalHealthPage = lazy(() => import("./pages/MaternalHealthPage"));
 const OutpatientCarePage = lazy(() => import("./pages/OutpatientCarePage"));
-const LabDiagnosticsPage = lazy(() => import("./pages/LabDiagnosticsPage"));
 const CommunityOutreachPage = lazy(() => import("./pages/CommunityOutreachPage"));
 const AboutPage = lazy(() => import("./pages/AboutPage"));
 const FounderStoryPage = lazy(() => import("./pages/FounderStoryPage"));
@@ -48,9 +47,8 @@ const App = () => (
             <Route element={<Layout><HomePage /></Layout>} path="/" />
             <Route element={<Layout><ServicesPage /></Layout>} path="/services" />
             <Route element={<Layout><ServiceDetailPage /></Layout>} path="/services/:serviceSlug" />
-            <Route element={<Layout><MaternalHealthPage /></Layout>} path="/services/maternal-health" />
+            {Object.entries(RETIRED_ROUTES).map(([from, to]) => <Route key={from} path={from} element={<Navigate to={to} replace />} />)}
             <Route element={<Layout><OutpatientCarePage /></Layout>} path="/services/outpatient-care" />
-            <Route element={<Layout><LabDiagnosticsPage /></Layout>} path="/services/lab-diagnostics" />
             <Route element={<Layout><CommunityOutreachPage /></Layout>} path="/services/community-outreach" />
             <Route element={<Layout><AboutPage /></Layout>} path="/about" />
             <Route element={<Layout><FounderStoryPage /></Layout>} path="/about/founder-story" />

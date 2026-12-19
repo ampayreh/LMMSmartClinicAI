@@ -14,3 +14,9 @@
 - [x] Give all nine service pages specific introductions and clear ultrasound next steps; verify every service route.
 - [x] Give every public route a relevant 1200×630 sharing image and verify the metadata and image responses.
 - [x] Expand the founder story opening with the founder's experience and the centre's origin; verify the page on desktop and mobile.
+
+# Rebrand follow-up fixes
+- [x] 1. Redirect old service addresses, remove the two old pages, point the home page link to Services.
+- [x] 2. Keep postnatal wording; add "After the birth" to Antenatal care in English and Luganda draft.
+- [x] 3. Remember the EN / LG choice on the device and open the site in it.
+- [x] 4. Luganda drafts for About, founder story and the nine service pages.
